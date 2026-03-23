@@ -1,0 +1,1430 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Cumpleaños Yareli</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="Recursos/style.css">
+</head>
+<body>
+<canvas id="particles-canvas"></canvas>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="bubble" style="width:200px;height:200px;background:#ff6eb4;left:5%;animation-duration:8s;"></div>
+  <div class="bubble" style="width:120px;height:120px;background:#ffd166;left:20%;animation-duration:11s;animation-delay:2s;"></div>
+  <div class="bubble" style="width:160px;height:160px;background:#06d6a0;left:70%;animation-duration:9s;animation-delay:1s;"></div>
+  <div class="bubble" style="width:80px;height:80px;background:#c77dff;left:85%;animation-duration:13s;animation-delay:3s;"></div>
+  <div class="bubble" style="width:140px;height:140px;background:#e63946;left:50%;animation-duration:10s;animation-delay:4s;"></div>
+  <!-- hámster kawaii top-left -->
+  <div class="kawaii-animal" style="top:8%;left:2%;animation-duration:4s;">
+    <svg width="76" height="76" viewBox="0 0 90 90"><ellipse cx="45" cy="56" rx="30" ry="26" fill="#f4c2a1"/><ellipse cx="45" cy="32" rx="26" ry="24" fill="#f4c2a1"/><ellipse cx="24" cy="14" rx="10" ry="10" fill="#f4c2a1"/><ellipse cx="24" cy="14" rx="6" ry="6" fill="#ffb3c6"/><ellipse cx="66" cy="14" rx="10" ry="10" fill="#f4c2a1"/><ellipse cx="66" cy="14" rx="6" ry="6" fill="#ffb3c6"/><ellipse cx="26" cy="36" rx="9" ry="7" fill="#ffb3c6" opacity="0.7"/><ellipse cx="64" cy="36" rx="9" ry="7" fill="#ffb3c6" opacity="0.7"/><ellipse cx="37" cy="28" rx="5" ry="5.5" fill="#1d1d1d"/><ellipse cx="53" cy="28" rx="5" ry="5.5" fill="#1d1d1d"/><ellipse cx="38.5" cy="26.5" rx="1.8" ry="1.8" fill="white"/><ellipse cx="54.5" cy="26.5" rx="1.8" ry="1.8" fill="white"/><ellipse cx="45" cy="35" rx="3" ry="2" fill="#e8808a"/><path d="M41 38 Q45 42 49 38" stroke="#c06070" stroke-width="1.4" fill="none" stroke-linecap="round"/><ellipse cx="28" cy="76" rx="10" ry="8" fill="#f4c2a1"/><ellipse cx="62" cy="76" rx="10" ry="8" fill="#f4c2a1"/></svg>
+  </div>
+  <!-- patito top-right -->
+  <div class="kawaii-animal" style="top:10%;right:4%;animation-duration:5s;animation-delay:1s;animation-name:floatAnimalR;">
+    <svg width="72" height="72" viewBox="0 0 85 85"><ellipse cx="42" cy="58" rx="28" ry="22" fill="#ffe066"/><ellipse cx="42" cy="30" rx="20" ry="20" fill="#ffe066"/><ellipse cx="57" cy="30" rx="10" ry="6" fill="#ffaa00"/><ellipse cx="57" cy="34" rx="10" ry="5" fill="#ff8800"/><ellipse cx="36" cy="25" rx="5" ry="5" fill="#1d1d1d"/><ellipse cx="37.5" cy="23.5" rx="1.8" ry="1.8" fill="white"/><ellipse cx="30" cy="33" rx="7" ry="5" fill="#ffb3c6" opacity="0.6"/><ellipse cx="30" cy="74" rx="8" ry="5" fill="#ff9900"/><ellipse cx="54" cy="74" rx="8" ry="5" fill="#ff9900"/></svg>
+  </div>
+  <!-- gatito bottom-left -->
+  <div class="kawaii-animal" style="bottom:14%;left:3%;animation-duration:6s;animation-delay:0.5s;">
+    <svg width="74" height="80" viewBox="0 0 80 85"><polygon points="18,20 10,2 30,18" fill="#ffb3c6"/><polygon points="20,19 14,5 28,17" fill="#f48fb1"/><polygon points="62,20 70,2 50,18" fill="#ffb3c6"/><polygon points="60,19 66,5 52,17" fill="#f48fb1"/><ellipse cx="40" cy="62" rx="28" ry="22" fill="#ffb3c6"/><ellipse cx="40" cy="34" rx="25" ry="24" fill="#ffb3c6"/><ellipse cx="22" cy="40" rx="9" ry="7" fill="#f48fb1" opacity="0.5"/><ellipse cx="58" cy="40" rx="9" ry="7" fill="#f48fb1" opacity="0.5"/><ellipse cx="32" cy="30" rx="5" ry="5.5" fill="#1d1d1d"/><ellipse cx="48" cy="30" rx="5" ry="5.5" fill="#1d1d1d"/><ellipse cx="33.5" cy="28.5" rx="1.8" ry="1.8" fill="white"/><ellipse cx="49.5" cy="28.5" rx="1.8" ry="1.8" fill="white"/><polygon points="40,37 37,41 43,41" fill="#e8808a"/><path d="M37 41 Q40 45 43 41" stroke="#c06070" stroke-width="1.2" fill="none" stroke-linecap="round"/><path d="M66 70 Q80 60 76 48" stroke="#f48fb1" stroke-width="7" fill="none" stroke-linecap="round"/><ellipse cx="27" cy="80" rx="10" ry="6" fill="#ffb3c6"/><ellipse cx="53" cy="80" rx="10" ry="6" fill="#ffb3c6"/></svg>
+  </div>
+  <!-- conejito bottom-right -->
+  <div class="kawaii-animal" style="bottom:10%;right:5%;animation-duration:4.5s;animation-delay:2s;animation-name:floatAnimalR;">
+    <svg width="76" height="90" viewBox="0 0 88 100"><ellipse cx="30" cy="16" rx="10" ry="20" fill="#f9d5e0"/><ellipse cx="30" cy="16" rx="6" ry="16" fill="#f4a0b8"/><ellipse cx="58" cy="14" rx="10" ry="20" fill="#f9d5e0"/><ellipse cx="58" cy="14" rx="6" ry="16" fill="#f4a0b8"/><ellipse cx="44" cy="72" rx="30" ry="24" fill="#f9d5e0"/><ellipse cx="44" cy="44" rx="24" ry="22" fill="#f9d5e0"/><ellipse cx="28" cy="50" rx="8" ry="6" fill="#ffb3c6" opacity="0.7"/><ellipse cx="60" cy="50" rx="8" ry="6" fill="#ffb3c6" opacity="0.7"/><ellipse cx="37" cy="40" rx="5" ry="5.5" fill="#1d1d1d"/><ellipse cx="51" cy="40" rx="5" ry="5.5" fill="#1d1d1d"/><ellipse cx="38.5" cy="38.5" rx="1.8" ry="1.8" fill="white"/><ellipse cx="52.5" cy="38.5" rx="1.8" ry="1.8" fill="white"/><ellipse cx="44" cy="47" rx="3" ry="2.2" fill="#e8808a"/><path d="M40 50 Q44 54 48 50" stroke="#c06070" stroke-width="1.2" fill="none" stroke-linecap="round"/><ellipse cx="30" cy="90" rx="12" ry="7" fill="#f9d5e0"/><ellipse cx="58" cy="90" rx="12" ry="7" fill="#f9d5e0"/><ellipse cx="70" cy="68" rx="7" ry="7" fill="white"/></svg>
+  </div>
+  <div class="hero-tag">De tu hermano, para ti</div>
+  <h1 class="hero-title">¡Feliz Cumpleaños!</h1>
+  <h2 class="hero-name">Yareli</h2>
+  <p class="hero-subtitle">Hoy el mundo es un poco mejor porque tú estás en él</p>
+  <div class="scroll-cta">Abre tu carta<div class="arrow-bounce"></div></div>
+</section>
+
+<!-- MENSAJE -->
+<section id="mensaje">
+  <div class="section-inner">
+    <div class="carta-wrapper">
+      <div class="carta-deco-top">🎀 🌸 🎀</div>
+      <div class="carta-saludo">Querida Yareli,</div>
+      <div class="carta-texto">
+        <p>Hoy es un día que merece ser celebrado con todo, porque hoy llegaste a este mundo y desde entonces nada volvió a ser igual. Cada año que pasa, me queda más claro lo afortunado que soy de tenerte como hermana.</p>
+        <p>Eres de esas personas que llenan los cuartos con energía aunque no digan nada, que hacen que los momentos más simples se conviertan en recuerdos que nunca quieres olvidar. Tienes una forma de ver la vida, de crear, de sentir las cosas, que muy poca gente tiene, y eso te hace única.</p>
+        <p>Te veo pintar y me pregunto cómo algo tan hermoso puede salir de tus manos con tanta naturalidad. Te veo emocionarte con las cosas que amas y pienso que ojalá el mundo entero pudiera ver la Yareli que yo veo todos los días, esa que es mucho más de lo que muchos imaginan.</p>
+        <p>En este cumpleaños quiero que sepas que siempre voy a estar aquí. Que puedes contar conmigo para lo que sea, lo que necesites, cuando sea. Que me enorgullece todo lo que eres y todo lo que estás construyendo, poco a poco, a tu manera.</p>
+        <p>Que todos tus sueños tengan el espacio que merecen. Que este año nuevo de vida esté lleno de cosas que te hagan reír hasta que te duela la panza, de momentos de paz, de arte, de las personas que te quieren. Te lo mereces todo, Yare, cada pedacito de felicidad.</p>
+      </div>
+      <div class="carta-firma">
+        <div class="firma-linea"></div><br>Con todo el cariño del mundo,<br><span>Tu hermano Uziel</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MASCOTAS -->
+<section id="mascotas">
+  <div class="section-inner">
+    <h2 class="mascotas-title reveal">Tus <span>peludos</span> te festejan</h2>
+    <p class="mascotas-subtitle reveal">¡Toda la familia peluda está aquí para ti!</p>
+    <div class="section-divider reveal"></div>
+    <div class="mascotas-grid">
+
+      <!-- DOLY — perro blanco -->
+      <div class="mascota-card a-pink reveal">
+        <div class="mascota-name">Doly</div>
+        <svg class="pet-svg" width="106" height="108" viewBox="0 0 106 108">
+          <ellipse cx="21" cy="40" rx="14" ry="22" fill="#ebebeb" transform="rotate(-12,21,40)"/>
+          <ellipse cx="21" cy="40" rx="8" ry="15" fill="#d8d8d8" transform="rotate(-12,21,40)"/>
+          <ellipse cx="85" cy="40" rx="14" ry="22" fill="#ebebeb" transform="rotate(12,85,40)"/>
+          <ellipse cx="85" cy="40" rx="8" ry="15" fill="#d8d8d8" transform="rotate(12,85,40)"/>
+          <ellipse cx="53" cy="84" rx="32" ry="22" fill="#f5f5f5"/>
+          <ellipse cx="53" cy="48" rx="30" ry="28" fill="#f5f5f5"/>
+          <ellipse cx="33" cy="54" rx="10" ry="8" fill="#ffb3c6" opacity="0.6"/>
+          <ellipse cx="73" cy="54" rx="10" ry="8" fill="#ffb3c6" opacity="0.6"/>
+          <ellipse cx="42" cy="42" rx="6.5" ry="7" fill="#2c2c2c"/>
+          <ellipse cx="64" cy="42" rx="6.5" ry="7" fill="#2c2c2c"/>
+          <ellipse cx="44" cy="40" rx="2.2" ry="2.2" fill="white"/>
+          <ellipse cx="66" cy="40" rx="2.2" ry="2.2" fill="white"/>
+          <ellipse cx="53" cy="54" rx="6" ry="4.5" fill="#c84060"/>
+          <ellipse cx="53" cy="52.5" rx="3" ry="1.5" fill="#e8708a" opacity="0.5"/>
+          <path d="M47 59 Q53 65 59 59" stroke="#b03050" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <ellipse cx="36" cy="100" rx="12" ry="7" fill="#f5f5f5"/>
+          <ellipse cx="70" cy="100" rx="12" ry="7" fill="#f5f5f5"/>
+          <path d="M82 76 Q100 62 95 48" stroke="#ebebeb" stroke-width="9" fill="none" stroke-linecap="round"/>
+          <path d="M30 65 Q53 72 76 65" stroke="#ff6eb4" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <ellipse cx="53" cy="68" rx="4" ry="4" fill="#ffd166"/>
+        </svg>
+      </div>
+
+      <!-- YING — chihuahua blanco orejas enormes -->
+      <div class="mascota-card a-yellow reveal">
+        <div class="mascota-name">Ying</div>
+        <svg class="pet-svg" width="106" height="108" viewBox="0 0 106 108">
+          <!-- orejas enormes blancas con interior rosado -->
+          <polygon points="18,54 2,2 42,44" fill="#f5f5f5"/>
+          <polygon points="20,54 6,6 40,44" fill="#f9b8c4"/>
+          <polygon points="88,54 104,2 64,44" fill="#f5f5f5"/>
+          <polygon points="86,54 100,6 66,44" fill="#f9b8c4"/>
+          <!-- cuerpo pequeño blanco -->
+          <ellipse cx="53" cy="88" rx="22" ry="17" fill="#f5f5f5"/>
+          <!-- cabeza grande blanca -->
+          <ellipse cx="53" cy="56" rx="26" ry="24" fill="#f5f5f5"/>
+          <!-- mejillas -->
+          <ellipse cx="34" cy="62" rx="10" ry="8" fill="#ffb3c6" opacity="0.7"/>
+          <ellipse cx="72" cy="62" rx="10" ry="8" fill="#ffb3c6" opacity="0.7"/>
+          <!-- ojos muy grandes negros -->
+          <ellipse cx="42" cy="50" rx="9" ry="10" fill="#111"/>
+          <ellipse cx="64" cy="50" rx="9" ry="10" fill="#111"/>
+          <ellipse cx="44.5" cy="47.5" rx="3.2" ry="3.2" fill="white"/>
+          <ellipse cx="66.5" cy="47.5" rx="3.2" ry="3.2" fill="white"/>
+          <!-- nariz pequeña rosada -->
+          <ellipse cx="53" cy="61" rx="4" ry="3" fill="#e8808a"/>
+          <!-- boca -->
+          <path d="M49 65 Q53 70 57 65" stroke="#c06080" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+          <!-- patitas -->
+          <ellipse cx="40" cy="101" rx="10" ry="6" fill="#f5f5f5"/>
+          <ellipse cx="66" cy="101" rx="10" ry="6" fill="#f5f5f5"/>
+          <!-- collar rojo -->
+          <path d="M34 72 Q53 79 72 72" stroke="#e63946" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <ellipse cx="53" cy="75" rx="3.5" ry="3.5" fill="#ffd166"/>
+        </svg>
+      </div>
+
+      <!-- POLLITO — hámster gordito -->
+      <div class="mascota-card a-orange reveal">
+        <div class="mascota-name">Pollito</div>
+        <svg class="pet-svg" width="106" height="108" viewBox="0 0 106 108">
+          <ellipse cx="53" cy="82" rx="40" ry="28" fill="#f4a85a"/>
+          <ellipse cx="16" cy="72" rx="16" ry="14" fill="#ffd09e" opacity="0.95"/>
+          <ellipse cx="90" cy="72" rx="16" ry="14" fill="#ffd09e" opacity="0.95"/>
+          <ellipse cx="53" cy="50" rx="30" ry="28" fill="#f4a85a"/>
+          <ellipse cx="28" cy="24" rx="13" ry="13" fill="#f4a85a"/>
+          <ellipse cx="28" cy="24" rx="7" ry="7" fill="#f9b8c4"/>
+          <ellipse cx="78" cy="24" rx="13" ry="13" fill="#f4a85a"/>
+          <ellipse cx="78" cy="24" rx="7" ry="7" fill="#f9b8c4"/>
+          <ellipse cx="30" cy="56" rx="13" ry="10" fill="#ffb3c6" opacity="0.8"/>
+          <ellipse cx="76" cy="56" rx="13" ry="10" fill="#ffb3c6" opacity="0.8"/>
+          <ellipse cx="42" cy="46" rx="6.5" ry="7" fill="#1a1a1a"/>
+          <ellipse cx="64" cy="46" rx="6.5" ry="7" fill="#1a1a1a"/>
+          <ellipse cx="44" cy="44" rx="2.3" ry="2.3" fill="white"/>
+          <ellipse cx="66" cy="44" rx="2.3" ry="2.3" fill="white"/>
+          <ellipse cx="53" cy="54" rx="4" ry="3" fill="#e8808a"/>
+          <path d="M45 58 Q53 67 61 58" stroke="#c06070" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <ellipse cx="34" cy="103" rx="10" ry="6" fill="#f4a85a"/>
+          <ellipse cx="72" cy="103" rx="10" ry="6" fill="#f4a85a"/>
+          <ellipse cx="53" cy="63" rx="5" ry="4" fill="#8b6914" opacity="0.35"/>
+        </svg>
+      </div>
+
+      <!-- PATITA — pato -->
+      <div class="mascota-card a-yellow reveal">
+        <div class="mascota-name">Patita</div>
+        <svg class="pet-svg" width="106" height="108" viewBox="0 0 106 108">
+          <ellipse cx="53" cy="80" rx="33" ry="26" fill="#ffe566"/>
+          <ellipse cx="82" cy="76" rx="17" ry="11" fill="#ffd000" transform="rotate(-22,82,76)"/>
+          <ellipse cx="24" cy="76" rx="17" ry="11" fill="#ffd000" transform="rotate(22,24,76)"/>
+          <ellipse cx="53" cy="46" rx="26" ry="25" fill="#ffe566"/>
+          <ellipse cx="72" cy="44" rx="15" ry="8" fill="#ff9900"/>
+          <ellipse cx="72" cy="49" rx="15" ry="7" fill="#ff7700"/>
+          <path d="M60 46 L84 46" stroke="#cc6600" stroke-width="1.5" fill="none"/>
+          <ellipse cx="44" cy="40" rx="6.5" ry="7" fill="#1a1a1a"/>
+          <ellipse cx="45.5" cy="38" rx="2.3" ry="2.3" fill="white"/>
+          <ellipse cx="34" cy="50" rx="9" ry="7" fill="#ffb3c6" opacity="0.7"/>
+          <ellipse cx="38" cy="100" rx="14" ry="8" fill="#ff9900"/>
+          <ellipse cx="66" cy="100" rx="14" ry="8" fill="#ff9900"/>
+          <ellipse cx="27" cy="102" rx="6" ry="4" fill="#ff8000"/>
+          <ellipse cx="49" cy="105" rx="6" ry="4" fill="#ff8000"/>
+          <ellipse cx="56" cy="105" rx="6" ry="4" fill="#ff8000"/>
+          <ellipse cx="77" cy="102" rx="6" ry="4" fill="#ff8000"/>
+          <ellipse cx="46" cy="22" rx="5" ry="9" fill="#ffe566" transform="rotate(-15,46,22)"/>
+          <ellipse cx="56" cy="20" rx="5" ry="10" fill="#ffd000" transform="rotate(5,56,20)"/>
+        </svg>
+      </div>
+
+      <!-- NAGUINI — serpiente amarilla manchas negras -->
+      <div class="mascota-card a-green reveal">
+        <div class="mascota-name">Naguini</div>
+        <svg class="pet-svg" width="106" height="108" viewBox="0 0 106 108">
+          <path d="M53 96 Q90 90 92 68 Q94 46 73 40 Q52 34 38 46 Q24 58 28 74 Q32 90 52 92" stroke="#f0e042" stroke-width="22" fill="none" stroke-linecap="round"/>
+          <ellipse cx="84" cy="70" rx="8" ry="6" fill="#222" opacity="0.85"/>
+          <ellipse cx="68" cy="42" rx="7" ry="6" fill="#222" opacity="0.85"/>
+          <ellipse cx="40" cy="48" rx="6" ry="7" fill="#222" opacity="0.85"/>
+          <ellipse cx="29" cy="72" rx="7" ry="6" fill="#222" opacity="0.85"/>
+          <ellipse cx="52" cy="90" rx="6" ry="5" fill="#222" opacity="0.85"/>
+          <ellipse cx="53" cy="28" rx="23" ry="19" fill="#f0e042"/>
+          <ellipse cx="64" cy="22" rx="6" ry="5" fill="#222" opacity="0.7"/>
+          <ellipse cx="43" cy="26" rx="7" ry="7.5" fill="#111"/>
+          <ellipse cx="63" cy="26" rx="7" ry="7.5" fill="#111"/>
+          <ellipse cx="43" cy="26" rx="4" ry="5.5" fill="#c8a000"/>
+          <ellipse cx="63" cy="26" rx="4" ry="5.5" fill="#c8a000"/>
+          <ellipse cx="43" cy="26" rx="1.6" ry="4" fill="#050505"/>
+          <ellipse cx="63" cy="26" rx="1.6" ry="4" fill="#050505"/>
+          <ellipse cx="44.5" cy="23.5" rx="1.8" ry="1.8" fill="white"/>
+          <ellipse cx="64.5" cy="23.5" rx="1.8" ry="1.8" fill="white"/>
+          <ellipse cx="35" cy="33" rx="8" ry="6" fill="#ffb3c6" opacity="0.7"/>
+          <ellipse cx="71" cy="33" rx="8" ry="6" fill="#ffb3c6" opacity="0.7"/>
+          <path d="M50 36 L53 44 L50 51" stroke="#e63946" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M56 36 L53 44 L56 51" stroke="#e63946" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <!-- ALIKA — husky -->
+      <div class="mascota-card a-blue reveal">
+        <div class="mascota-name">Alika</div>
+        <svg class="pet-svg" width="106" height="108" viewBox="0 0 106 108">
+          <polygon points="26,44 16,6 44,40" fill="#444"/>
+          <polygon points="27,44 20,10 42,40" fill="#e8e8e8"/>
+          <polygon points="80,44 90,6 62,40" fill="#444"/>
+          <polygon points="79,44 86,10 64,40" fill="#e8e8e8"/>
+          <ellipse cx="53" cy="84" rx="32" ry="22" fill="#555"/>
+          <ellipse cx="53" cy="91" rx="26" ry="14" fill="#e8e8e8"/>
+          <ellipse cx="53" cy="50" rx="30" ry="28" fill="#555"/>
+          <ellipse cx="53" cy="57" rx="22" ry="18" fill="#e8e8e8"/>
+          <ellipse cx="40" cy="46" rx="13" ry="9" fill="#2a2a2a"/>
+          <ellipse cx="66" cy="46" rx="13" ry="9" fill="#2a2a2a"/>
+          <ellipse cx="40" cy="46" rx="7.5" ry="8" fill="#1a7fff"/>
+          <ellipse cx="66" cy="46" rx="7.5" ry="8" fill="#1a7fff"/>
+          <ellipse cx="40" cy="46" rx="4.5" ry="5.5" fill="#0044cc"/>
+          <ellipse cx="66" cy="46" rx="4.5" ry="5.5" fill="#0044cc"/>
+          <ellipse cx="42" cy="43.5" rx="2.2" ry="2.2" fill="white"/>
+          <ellipse cx="68" cy="43.5" rx="2.2" ry="2.2" fill="white"/>
+          <ellipse cx="53" cy="59" rx="6.5" ry="5" fill="#111"/>
+          <path d="M47 64 Q53 71 59 64" stroke="#222" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <ellipse cx="33" cy="60" rx="9" ry="7" fill="#ffb3c6" opacity="0.4"/>
+          <ellipse cx="73" cy="60" rx="9" ry="7" fill="#ffb3c6" opacity="0.4"/>
+          <ellipse cx="36" cy="101" rx="12" ry="7" fill="#555"/>
+          <ellipse cx="70" cy="101" rx="12" ry="7" fill="#555"/>
+          <path d="M82 76 Q100 62 95 46" stroke="#555" stroke-width="12" fill="none" stroke-linecap="round"/>
+          <path d="M82 76 Q100 62 95 46" stroke="#e8e8e8" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <path d="M30 69 Q53 76 76 69" stroke="#06d6a0" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <ellipse cx="53" cy="72" rx="4" ry="4" fill="#ffd166"/>
+        </svg>
+      </div>
+
+      <!-- NICKY — viejo pastor inglés (blanco y negro, muy peludo) -->
+      <div class="mascota-card a-cream reveal">
+        <div class="mascota-name">Nicky</div>
+        <svg class="pet-svg" width="106" height="108" viewBox="0 0 106 108">
+          <!-- pelo esponjoso extra en cabeza -->
+          <ellipse cx="53" cy="36" rx="42" ry="36" fill="#e8e8e8"/>
+          <!-- manchas negras cuerpo -->
+          <ellipse cx="36" cy="30" rx="22" ry="18" fill="#222"/>
+          <ellipse cx="72" cy="55" rx="18" ry="20" fill="#222"/>
+          <!-- orejas caídas largas muy peludas -->
+          <ellipse cx="18" cy="48" rx="16" ry="28" fill="#e8e8e8" transform="rotate(-10,18,48)"/>
+          <ellipse cx="88" cy="48" rx="16" ry="28" fill="#222" transform="rotate(10,88,48)"/>
+          <!-- cuerpo muy esponjoso -->
+          <ellipse cx="53" cy="84" rx="38" ry="26" fill="#e8e8e8"/>
+          <ellipse cx="30" cy="80" rx="18" ry="16" fill="#222"/>
+          <!-- textura pelo en cuerpo -->
+          <path d="M14 72 Q22 60 18 50" stroke="#ccc" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <path d="M92 72 Q84 60 88 50" stroke="#ccc" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <path d="M25 90 Q32 78 28 68" stroke="#ccc" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <!-- cabeza -->
+          <ellipse cx="53" cy="46" rx="30" ry="28" fill="#e8e8e8"/>
+          <!-- flequillo que cubre ojos (pastor inglés) -->
+          <ellipse cx="53" cy="42" rx="28" ry="16" fill="#e8e8e8"/>
+          <ellipse cx="40" cy="38" rx="14" ry="12" fill="#222"/>
+          <!-- ojos que APENAS se ven bajo el flequillo -->
+          <ellipse cx="42" cy="46" rx="6" ry="6.5" fill="#3d2800"/>
+          <ellipse cx="64" cy="46" rx="6" ry="6.5" fill="#3d2800"/>
+          <ellipse cx="43.5" cy="44.5" rx="2" ry="2" fill="white"/>
+          <ellipse cx="65.5" cy="44.5" rx="2" ry="2" fill="white"/>
+          <!-- nariz grande oscura -->
+          <ellipse cx="53" cy="57" rx="7" ry="6" fill="#111"/>
+          <!-- lengua feliz -->
+          <ellipse cx="53" cy="65" rx="7" ry="6" fill="#ff6b8a"/>
+          <!-- patitas muy peludas -->
+          <ellipse cx="32" cy="102" rx="14" ry="8" fill="#e8e8e8"/>
+          <ellipse cx="74" cy="102" rx="14" ry="8" fill="#e8e8e8"/>
+          <ellipse cx="32" cy="102" rx="10" ry="5" fill="#222"/>
+          <!-- cola corta esponjosa -->
+          <ellipse cx="88" cy="82" rx="12" ry="10" fill="#e8e8e8"/>
+          <!-- collar morado placa N -->
+          <path d="M29 68 Q53 75 77 68" stroke="#c77dff" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <ellipse cx="53" cy="71" rx="5.5" ry="5.5" fill="#ffd166"/>
+          <text x="53" y="74" font-size="6" fill="#7a5810" text-anchor="middle" font-family="Fredoka One,cursive" font-weight="bold">N</text>
+        </svg>
+      </div>
+
+      <!-- ASHOKA — gato negro -->
+      <div class="mascota-card a-dark reveal">
+        <div class="mascota-name">Ashoka</div>
+        <svg class="pet-svg" width="106" height="108" viewBox="0 0 106 108">
+          <polygon points="22,44 12,4 40,40" fill="#0d0d1e"/>
+          <polygon points="24,44 16,8 38,40" fill="#16162a"/>
+          <polygon points="84,44 94,4 66,40" fill="#0d0d1e"/>
+          <polygon points="82,44 90,8 68,40" fill="#16162a"/>
+          <ellipse cx="53" cy="84" rx="32" ry="22" fill="#0d0d1e"/>
+          <ellipse cx="53" cy="50" rx="30" ry="28" fill="#0d0d1e"/>
+          <ellipse cx="40" cy="46" rx="8.5" ry="9" fill="#00cc66"/>
+          <ellipse cx="66" cy="46" rx="8.5" ry="9" fill="#00cc66"/>
+          <ellipse cx="40" cy="46" rx="5.5" ry="6.5" fill="#008844"/>
+          <ellipse cx="66" cy="46" rx="5.5" ry="6.5" fill="#008844"/>
+          <ellipse cx="40" cy="46" rx="2" ry="5.5" fill="#050505"/>
+          <ellipse cx="66" cy="46" rx="2" ry="5.5" fill="#050505"/>
+          <ellipse cx="41.8" cy="43.5" rx="1.8" ry="1.8" fill="white"/>
+          <ellipse cx="67.8" cy="43.5" rx="1.8" ry="1.8" fill="white"/>
+          <ellipse cx="30" cy="54" rx="9" ry="7" fill="#ffb3c6" opacity="0.3"/>
+          <ellipse cx="76" cy="54" rx="9" ry="7" fill="#ffb3c6" opacity="0.3"/>
+          <polygon points="53,55 49,59 57,59" fill="#ff8fa3"/>
+          <path d="M49 59 Q53 64 57 59" stroke="#d06080" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+          <line x1="14" y1="54" x2="36" y2="56" stroke="white" stroke-width="1.3" opacity="0.85"/>
+          <line x1="14" y1="58" x2="36" y2="58" stroke="white" stroke-width="1.3" opacity="0.85"/>
+          <line x1="70" y1="56" x2="92" y2="54" stroke="white" stroke-width="1.3" opacity="0.85"/>
+          <line x1="70" y1="58" x2="92" y2="58" stroke="white" stroke-width="1.3" opacity="0.85"/>
+          <ellipse cx="36" cy="101" rx="12" ry="7" fill="#0d0d1e"/>
+          <ellipse cx="70" cy="101" rx="12" ry="7" fill="#0d0d1e"/>
+          <path d="M82 77 Q100 62 94 46" stroke="#0d0d1e" stroke-width="10" fill="none" stroke-linecap="round"/>
+          <path d="M30 67 Q53 74 76 67" stroke="#c77dff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <ellipse cx="53" cy="70" rx="4" ry="4" fill="#ffd166"/>
+        </svg>
+      </div>
+
+      <!-- CERSI — gata calico -->
+      <div class="mascota-card a-orange reveal">
+        <div class="mascota-name">Cersi</div>
+        <svg class="pet-svg" width="106" height="108" viewBox="0 0 106 108">
+          <polygon points="22,44 12,4 40,40" fill="#f5e8d0"/>
+          <polygon points="24,44 16,8 38,40" fill="#f9b8c4"/>
+          <polygon points="84,44 94,4 66,40" fill="#e8803a"/>
+          <polygon points="82,44 90,8 68,40" fill="#f4a060"/>
+          <ellipse cx="53" cy="84" rx="32" ry="22" fill="#f5e8d0"/>
+          <ellipse cx="36" cy="80" rx="14" ry="12" fill="#1a1a1a"/>
+          <ellipse cx="70" cy="87" rx="16" ry="10" fill="#e8803a"/>
+          <ellipse cx="53" cy="50" rx="30" ry="28" fill="#f5e8d0"/>
+          <ellipse cx="68" cy="46" rx="18" ry="15" fill="#e8803a"/>
+          <ellipse cx="38" cy="42" rx="14" ry="13" fill="#1a1a1a"/>
+          <ellipse cx="40" cy="46" rx="8" ry="8.5" fill="#d4860a"/>
+          <ellipse cx="66" cy="46" rx="8" ry="8.5" fill="#d4860a"/>
+          <ellipse cx="40" cy="46" rx="2.2" ry="6" fill="#060606"/>
+          <ellipse cx="66" cy="46" rx="2.2" ry="6" fill="#060606"/>
+          <ellipse cx="41.8" cy="43.5" rx="2.2" ry="2.2" fill="white"/>
+          <ellipse cx="67.8" cy="43.5" rx="2.2" ry="2.2" fill="white"/>
+          <ellipse cx="32" cy="56" rx="9" ry="7" fill="#ffb3c6" opacity="0.5"/>
+          <ellipse cx="74" cy="56" rx="9" ry="7" fill="#ffb3c6" opacity="0.5"/>
+          <polygon points="53,56 49,60 57,60" fill="#e8808a"/>
+          <path d="M49 60 Q53 65 57 60" stroke="#c06070" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+          <line x1="14" y1="56" x2="36" y2="58" stroke="#777" stroke-width="1.2" opacity="0.7"/>
+          <line x1="14" y1="60" x2="36" y2="60" stroke="#777" stroke-width="1.2" opacity="0.7"/>
+          <line x1="70" y1="58" x2="92" y2="56" stroke="#777" stroke-width="1.2" opacity="0.7"/>
+          <line x1="70" y1="60" x2="92" y2="60" stroke="#777" stroke-width="1.2" opacity="0.7"/>
+          <ellipse cx="36" cy="101" rx="12" ry="7" fill="#f5e8d0"/>
+          <ellipse cx="70" cy="101" rx="12" ry="7" fill="#f5e8d0"/>
+          <path d="M82 77 Q100 62 94 46" stroke="#e8803a" stroke-width="9" fill="none" stroke-linecap="round"/>
+          <path d="M30 68 Q53 75 76 68" stroke="#ff6eb4" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <!-- MILES — gato negro peludo -->
+      <div class="mascota-card a-gray reveal">
+        <div class="mascota-name">Miles</div>
+        <svg class="pet-svg" width="106" height="108" viewBox="0 0 106 108">
+          <ellipse cx="53" cy="52" rx="50" ry="46" fill="#080810" opacity="0.25"/>
+          <polygon points="18,32 10,6 30,28" fill="#080810"/>
+          <polygon points="40,18 36,2 50,22" fill="#080810"/>
+          <polygon points="66,18 70,2 56,22" fill="#080810"/>
+          <polygon points="88,32 96,6 76,28" fill="#080810"/>
+          <polygon points="24,44 18,14 40,40" fill="#111122"/>
+          <polygon points="82,44 88,14 66,40" fill="#111122"/>
+          <ellipse cx="53" cy="84" rx="38" ry="26" fill="#111122"/>
+          <path d="M20 78 Q26 66 22 56" stroke="#080810" stroke-width="4" fill="none"/>
+          <path d="M86 78 Q80 66 84 56" stroke="#080810" stroke-width="4" fill="none"/>
+          <ellipse cx="53" cy="50" rx="30" ry="28" fill="#111122"/>
+          <ellipse cx="53" cy="50" rx="35" ry="33" fill="none" stroke="#080810" stroke-width="7"/>
+          <ellipse cx="41" cy="46" rx="9" ry="9.5" fill="#cc9900"/>
+          <ellipse cx="65" cy="46" rx="9" ry="9.5" fill="#cc9900"/>
+          <ellipse cx="41" cy="46" rx="6" ry="7" fill="#a07000"/>
+          <ellipse cx="65" cy="46" rx="6" ry="7" fill="#a07000"/>
+          <ellipse cx="41" cy="46" rx="2.2" ry="6" fill="#050505"/>
+          <ellipse cx="65" cy="46" rx="2.2" ry="6" fill="#050505"/>
+          <ellipse cx="42.8" cy="43.5" rx="2" ry="2" fill="white"/>
+          <ellipse cx="66.8" cy="43.5" rx="2" ry="2" fill="white"/>
+          <ellipse cx="30" cy="54" rx="9" ry="7" fill="#ffb3c6" opacity="0.28"/>
+          <ellipse cx="76" cy="54" rx="9" ry="7" fill="#ffb3c6" opacity="0.28"/>
+          <polygon points="53,55 49,59 57,59" fill="#ff8fa3"/>
+          <path d="M49 59 Q53 64 57 59" stroke="#d06080" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+          <line x1="8" y1="52" x2="34" y2="54" stroke="white" stroke-width="1.6" opacity="0.9"/>
+          <line x1="8" y1="57" x2="34" y2="57" stroke="white" stroke-width="1.6" opacity="0.9"/>
+          <line x1="8" y1="62" x2="34" y2="60" stroke="white" stroke-width="1.6" opacity="0.9"/>
+          <line x1="72" y1="54" x2="98" y2="52" stroke="white" stroke-width="1.6" opacity="0.9"/>
+          <line x1="72" y1="57" x2="98" y2="57" stroke="white" stroke-width="1.6" opacity="0.9"/>
+          <line x1="72" y1="60" x2="98" y2="62" stroke="white" stroke-width="1.6" opacity="0.9"/>
+          <path d="M84 80 Q106 62 100 40" stroke="#111122" stroke-width="16" fill="none" stroke-linecap="round"/>
+          <path d="M84 80 Q106 62 100 40" stroke="#080810" stroke-width="8" fill="none" stroke-linecap="round"/>
+          <ellipse cx="36" cy="102" rx="13" ry="8" fill="#111122"/>
+          <ellipse cx="70" cy="102" rx="13" ry="8" fill="#111122"/>
+        </svg>
+      </div>
+
+      <!-- LAGERTA — gata blanca -->
+      <div class="mascota-card a-blue reveal">
+        <div class="mascota-name">Lagerta</div>
+        <svg class="pet-svg" width="106" height="108" viewBox="0 0 106 108">
+          <polygon points="22,44 12,4 40,40" fill="#f0f0f0"/>
+          <polygon points="24,44 16,8 38,40" fill="#f9b8c4"/>
+          <polygon points="84,44 94,4 66,40" fill="#f0f0f0"/>
+          <polygon points="82,44 90,8 68,40" fill="#f9b8c4"/>
+          <ellipse cx="53" cy="84" rx="32" ry="22" fill="#f8f8f8"/>
+          <ellipse cx="53" cy="50" rx="30" ry="28" fill="#f8f8f8"/>
+          <ellipse cx="40" cy="45" rx="8.5" ry="9" fill="#2288ff"/>
+          <ellipse cx="40" cy="45" rx="5.5" ry="6.5" fill="#1166dd"/>
+          <ellipse cx="40" cy="45" rx="2.2" ry="6" fill="#080808"/>
+          <ellipse cx="41.8" cy="42.5" rx="2.2" ry="2.2" fill="white"/>
+          <ellipse cx="67" cy="43" rx="8.5" ry="9" fill="#2288ff"/>
+          <ellipse cx="67" cy="43" rx="5.5" ry="6.5" fill="#1166dd"/>
+          <ellipse cx="64.5" cy="41.5" rx="2.2" ry="6" fill="#080808"/>
+          <ellipse cx="65.5" cy="39.5" rx="2.2" ry="2.2" fill="white"/>
+          <ellipse cx="31" cy="56" rx="11" ry="9" fill="#ffb3c6" opacity="0.75"/>
+          <ellipse cx="75" cy="56" rx="11" ry="9" fill="#ffb3c6" opacity="0.75"/>
+          <polygon points="53,55 49,59 57,59" fill="#ffb3c6"/>
+          <path d="M49 59 Q53 64 57 59" stroke="#d080a0" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+          <line x1="14" y1="56" x2="36" y2="58" stroke="#ddd" stroke-width="1.3"/>
+          <line x1="14" y1="60" x2="36" y2="60" stroke="#ddd" stroke-width="1.3"/>
+          <line x1="70" y1="58" x2="92" y2="56" stroke="#ddd" stroke-width="1.3"/>
+          <line x1="70" y1="60" x2="92" y2="60" stroke="#ddd" stroke-width="1.3"/>
+          <ellipse cx="36" cy="101" rx="12" ry="7" fill="#f8f8f8"/>
+          <ellipse cx="70" cy="101" rx="12" ry="7" fill="#f8f8f8"/>
+          <path d="M82 77 Q100 62 94 46" stroke="#f0f0f0" stroke-width="9" fill="none" stroke-linecap="round"/>
+          <path d="M30 67 Q53 74 76 67" stroke="#ffd166" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <ellipse cx="53" cy="70" rx="4" ry="4" fill="#2288ff"/>
+        </svg>
+      </div>
+
+      <!-- NAMI — gata atigrada -->
+      <div class="mascota-card a-teal reveal">
+        <div class="mascota-name">Nami</div>
+        <svg class="pet-svg" width="106" height="108" viewBox="0 0 106 108">
+          <polygon points="22,44 12,4 40,40" fill="#888"/>
+          <polygon points="24,44 16,8 38,40" fill="#f9b8c4"/>
+          <polygon points="84,44 94,4 66,40" fill="#888"/>
+          <polygon points="82,44 90,8 68,40" fill="#f9b8c4"/>
+          <ellipse cx="53" cy="84" rx="32" ry="22" fill="#9a9a9a"/>
+          <ellipse cx="53" cy="90" rx="22" ry="14" fill="#f5f5f5"/>
+          <path d="M26 74 Q34 66 30 58" stroke="#555" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <path d="M33 80 Q42 70 40 62" stroke="#555" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+          <path d="M80 74 Q72 66 76 58" stroke="#555" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <path d="M73 80 Q64 70 66 62" stroke="#555" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+          <ellipse cx="53" cy="50" rx="30" ry="28" fill="#9a9a9a"/>
+          <ellipse cx="53" cy="58" rx="19" ry="13" fill="#f5f5f5"/>
+          <path d="M36 30 Q40 22 38 14" stroke="#555" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M53 28 Q53 20 53 12" stroke="#555" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M70 30 Q66 22 68 14" stroke="#555" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M42 36 Q48 30 53 35 Q58 30 64 36" stroke="#555" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+          <ellipse cx="40" cy="46" rx="8.5" ry="9" fill="#4caf50"/>
+          <ellipse cx="66" cy="46" rx="8.5" ry="9" fill="#4caf50"/>
+          <ellipse cx="40" cy="46" rx="2.2" ry="6.5" fill="#080808"/>
+          <ellipse cx="66" cy="46" rx="2.2" ry="6.5" fill="#080808"/>
+          <ellipse cx="41.8" cy="43.5" rx="2.2" ry="2.2" fill="white"/>
+          <ellipse cx="67.8" cy="43.5" rx="2.2" ry="2.2" fill="white"/>
+          <ellipse cx="30" cy="56" rx="10" ry="8" fill="#ffb3c6" opacity="0.6"/>
+          <ellipse cx="76" cy="56" rx="10" ry="8" fill="#ffb3c6" opacity="0.6"/>
+          <polygon points="53,57 49,61 57,61" fill="#e8808a"/>
+          <path d="M49 61 Q53 66 57 61" stroke="#c06070" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+          <line x1="14" y1="58" x2="36" y2="59" stroke="#aaa" stroke-width="1.3"/>
+          <line x1="14" y1="62" x2="36" y2="62" stroke="#aaa" stroke-width="1.3"/>
+          <line x1="70" y1="59" x2="92" y2="58" stroke="#aaa" stroke-width="1.3"/>
+          <line x1="70" y1="62" x2="92" y2="62" stroke="#aaa" stroke-width="1.3"/>
+          <ellipse cx="36" cy="101" rx="12" ry="7" fill="#9a9a9a"/>
+          <ellipse cx="70" cy="101" rx="12" ry="7" fill="#9a9a9a"/>
+          <path d="M84 78 Q102 62 96 46" stroke="#9a9a9a" stroke-width="11" fill="none" stroke-linecap="round"/>
+          <path d="M84 78 Q102 62 96 46" stroke="#666" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="7 4"/>
+          <path d="M30 68 Q53 75 76 68" stroke="#20b2aa" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <ellipse cx="53" cy="71" rx="4" ry="4" fill="#ffd166"/>
+        </svg>
+      </div>
+
+    </div><!-- /mascotas-grid -->
+  </div>
+</section>
+
+<!-- ESCENA INTERACTIVA -->
+<section id="escena-section">
+  <div class="section-inner">
+    <h2 class="escena-title reveal">¡Todos jugando <span>juntos</span>!</h2>
+    <p class="mascotas-subtitle reveal">Tu familia peluda en un día de juego 🐾</p>
+    <div class="section-divider reveal"></div>
+    <div class="escena-container reveal">
+      <canvas id="escena-canvas" width="900" height="480"></canvas>
+    </div>
+  </div>
+</section>
+
+<!-- ARTE -->
+<section id="arte-section">
+  <div class="section-inner">
+    <h2 class="section-title reveal">Tu lienzo, tu mundo</h2>
+    <div class="section-divider reveal"></div>
+    <div class="arte-canvas-wrapper">
+      <p class="canvas-label reveal">Pinta algo aquí, para celebrar 🐾</p>
+      <div class="mini-canvas reveal">
+        <canvas id="draw-canvas" width="600" height="300"></canvas>
+      </div>
+      <div class="color-palette reveal" id="palette">
+        <div class="color-dot active" style="background:#e63946;" data-color="#e63946"></div>
+        <div class="color-dot" style="background:#ff6eb4;" data-color="#ff6eb4"></div>
+        <div class="color-dot" style="background:#ffd166;" data-color="#ffd166"></div>
+        <div class="color-dot" style="background:#06d6a0;" data-color="#06d6a0"></div>
+        <div class="color-dot" style="background:#457b9d;" data-color="#457b9d"></div>
+        <div class="color-dot" style="background:#c77dff;" data-color="#c77dff"></div>
+        <div class="color-dot" style="background:#f4845f;" data-color="#f4845f"></div>
+        <div class="color-dot" style="background:#1d3557;" data-color="#1d3557"></div>
+      </div>
+      <div class="brush-controls reveal">
+        <button class="brush-btn" id="brush-sm">Fino</button>
+        <button class="brush-btn" id="brush-md">Medio</button>
+        <button class="brush-btn" id="brush-lg">Grueso</button>
+        <button class="brush-btn" id="clear-btn">Limpiar</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PASTEL -->
+<section id="cake-section">
+  <div class="section-inner">
+    <div class="cake-wrapper">
+      <div class="cake-svg-container" id="cakeSvg">
+        <svg width="260" height="280" viewBox="0 0 260 280" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="130" cy="262" rx="110" ry="14" fill="#f0d9b5" opacity="0.5"/>
+          <rect x="30" y="170" width="200" height="80" rx="14" fill="#ff6eb4"/>
+          <rect x="20" y="163" width="220" height="20" rx="8" fill="#ff8fc4"/>
+          <rect x="45" y="110" width="170" height="65" rx="12" fill="#ffd166"/>
+          <rect x="35" y="103" width="190" height="18" rx="7" fill="#ffe38a"/>
+          <rect x="60" y="62" width="140" height="52" rx="10" fill="#06d6a0"/>
+          <rect x="50" y="55" width="160" height="16" rx="6" fill="#2de0b0"/>
+          <path d="M30 163 Q60 148 90 163 Q120 148 150 163 Q180 148 210 163 Q225 155 230 163" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <path d="M45 103 Q70 90 95 103 Q120 90 145 103 Q170 90 195 103 Q205 97 215 103" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path d="M60 55 Q80 44 100 55 Q120 44 140 55 Q160 44 180 55 Q190 50 200 55" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <text x="52" y="156" font-size="20">🐹</text>
+          <text x="116" y="156" font-size="20">🐾</text>
+          <text x="178" y="156" font-size="20">🐱</text>
+          <text x="76" y="98" font-size="17">🌸</text>
+          <text x="158" y="98" font-size="17">🌸</text>
+          <rect x="98" y="28" width="8" height="34" rx="4" fill="#e63946"/>
+          <rect x="128" y="20" width="8" height="42" rx="4" fill="#c77dff"/>
+          <rect x="158" y="28" width="8" height="34" rx="4" fill="#ffd166"/>
+          <g class="flame" id="flame1" style="transform-origin:102px 30px"><ellipse cx="102" cy="24" rx="6" ry="10" fill="#ffd166" opacity="0.9"/><ellipse cx="102" cy="26" rx="3.5" ry="6" fill="#ff6b35"/></g>
+          <g class="flame" id="flame2" style="transform-origin:132px 22px;animation-delay:0.2s"><ellipse cx="132" cy="16" rx="6" ry="10" fill="#ffd166" opacity="0.9"/><ellipse cx="132" cy="18" rx="3.5" ry="6" fill="#ff6b35"/></g>
+          <g class="flame" id="flame3" style="transform-origin:162px 30px;animation-delay:0.4s"><ellipse cx="162" cy="24" rx="6" ry="10" fill="#ffd166" opacity="0.9"/><ellipse cx="162" cy="26" rx="3.5" ry="6" fill="#ff6b35"/></g>
+          <text x="130" y="208" font-family="Fredoka One,cursive" font-size="18" fill="white" text-anchor="middle" font-weight="bold">¡Feliz Cumple!</text>
+        </svg>
+      </div>
+      <p class="cake-msg" id="cakeMsg">Pide un deseo y sopla las velitas 🐾</p>
+      <button class="blow-btn" id="blowBtn" onclick="blowCandles()">Soplar velitas 🎂</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div style="overflow:hidden;">
+    <div class="footer-runner">
+      <span>🐹</span><span>🐕</span><span>🌸</span><span>🐱</span><span>⭐</span><span>🐾</span><span>🦆</span><span>💫</span>
+      <span>🐹</span><span>🐕</span><span>🌸</span><span>🐱</span><span>⭐</span><span>🐾</span><span>🦆</span><span>💫</span>
+    </div>
+  </div>
+  <p class="footer-msg">Con todo el amor del mundo, Yare 🐾</p>
+  <p class="footer-sub">De tu hermano Uziel</p>
+</footer>
+
+<script>
+// PARTÍCULAS
+const canvas=document.getElementById('particles-canvas');
+const ctx=canvas.getContext('2d');
+let particles=[];
+function resizeCanvas(){canvas.width=window.innerWidth;canvas.height=window.innerHeight;}
+resizeCanvas();window.addEventListener('resize',resizeCanvas);
+const emojis=['🐹','🐾','🌸','⭐','✨','🐱','💫','🐰'];
+class Particle{
+  constructor(){this.reset();}
+  reset(){this.x=Math.random()*canvas.width;this.y=canvas.height+20;this.emoji=emojis[Math.floor(Math.random()*emojis.length)];this.size=14+Math.random()*16;this.speed=0.4+Math.random()*0.8;this.opacity=0;this.targetOpacity=0.3+Math.random()*0.4;this.drift=(Math.random()-0.5)*0.5;this.rotation=Math.random()*Math.PI*2;this.rotSpeed=(Math.random()-0.5)*0.02;}
+  update(){this.y-=this.speed;this.x+=this.drift;this.rotation+=this.rotSpeed;if(this.y>canvas.height*0.8)this.opacity=Math.min(this.opacity+0.01,this.targetOpacity);if(this.y<canvas.height*0.2)this.opacity=Math.max(this.opacity-0.01,0);if(this.y<-30)this.reset();}
+  draw(){ctx.save();ctx.globalAlpha=this.opacity;ctx.translate(this.x,this.y);ctx.rotate(this.rotation);ctx.font=`${this.size}px serif`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(this.emoji,0,0);ctx.restore();}
+}
+for(let i=0;i<25;i++){const p=new Particle();p.y=Math.random()*canvas.height;particles.push(p);}
+function animateParticles(){ctx.clearRect(0,0,canvas.width,canvas.height);particles.forEach(p=>{p.update();p.draw();});requestAnimationFrame(animateParticles);}
+animateParticles();
+
+// SCROLL REVEAL
+const observer=new IntersectionObserver((entries)=>{entries.forEach(entry=>{if(entry.isIntersecting)entry.target.classList.add('visible');});},{threshold:0.1});
+document.querySelectorAll('.reveal,.carta-deco-top,.carta-saludo,.carta-texto p,.carta-firma,.mascota-card,.cake-svg-container,.cake-msg,.blow-btn').forEach(el=>observer.observe(el));
+document.querySelectorAll('.carta-texto p').forEach((p,i)=>{p.style.transitionDelay=`${0.2+i*0.15}s`;});
+document.querySelectorAll('.mascota-card').forEach((c,i)=>{c.style.transitionDelay=`${i*0.07}s`;});
+
+// ============================================================
+// ESCENA ANIMADA — todas las mascotas jugando juntas
+// ============================================================
+const escenaCanvas = document.getElementById('escena-canvas');
+const ec = escenaCanvas.getContext('2d');
+const EW = escenaCanvas.width;
+const EH = escenaCanvas.height;
+
+// Resize escena canvas para mobile
+function resizeEscena(){
+  const maxW = Math.min(window.innerWidth - 40, 900);
+  escenaCanvas.style.width = maxW + 'px';
+  escenaCanvas.style.height = (maxW * 480/900) + 'px';
+}
+resizeEscena(); window.addEventListener('resize', resizeEscena);
+
+let eTime = 0;
+
+// Colores del fondo de escena
+const skyColors = ['#c8e6ff','#dff5ff','#c8f5e0'];
+
+// Partículas flotantes en escena
+const sceneParticles = [];
+for(let i=0;i<18;i++){
+  sceneParticles.push({
+    x: Math.random()*EW, y: Math.random()*EH*0.5,
+    emoji: ['🌸','⭐','✨','🌺','🍃'][Math.floor(Math.random()*5)],
+    size: 12+Math.random()*14, speed: 0.2+Math.random()*0.3,
+    drift: (Math.random()-0.5)*0.4, opacity: 0.4+Math.random()*0.4
+  });
+}
+
+// ——— Funciones de dibujo de personajes ———
+
+function drawGrass(t){
+  // cielo degradado
+  const sky = ec.createLinearGradient(0,0,0,EH*0.6);
+  sky.addColorStop(0,'#b8e0ff');
+  sky.addColorStop(1,'#e8fff4');
+  ec.fillStyle = sky;
+  ec.fillRect(0,0,EW,EH*0.68);
+  // suelo
+  const ground = ec.createLinearGradient(0,EH*0.65,0,EH);
+  ground.addColorStop(0,'#7ec850');
+  ground.addColorStop(1,'#5aab30');
+  ec.fillStyle = ground;
+  ec.fillRect(0,EH*0.65,EW,EH*0.35);
+  // detalle cesped con olas
+  ec.fillStyle='#8fd960';
+  ec.beginPath();
+  ec.moveTo(0,EH*0.65);
+  for(let x=0;x<=EW;x+=20){
+    ec.lineTo(x, EH*0.65 - 6*Math.sin((x*0.05)+t*0.8));
+  }
+  ec.lineTo(EW,EH*0.65+20);ec.lineTo(0,EH*0.65+20);ec.closePath();
+  ec.fill();
+  // nubes
+  drawCloud(ec,100+Math.sin(t*0.2)*15,60,80,35,0.85);
+  drawCloud(ec,400+Math.sin(t*0.15+1)*12,40,110,40,0.9);
+  drawCloud(ec,720+Math.sin(t*0.18+2)*10,70,90,35,0.8);
+  // sol
+  ec.save();
+  ec.translate(EW-80,70);
+  ec.fillStyle='#ffd166';
+  ec.shadowColor='#ffaa00';ec.shadowBlur=20;
+  ec.beginPath();ec.arc(0,0,30,0,Math.PI*2);ec.fill();
+  ec.shadowBlur=0;
+  // rayitos
+  for(let r=0;r<8;r++){
+    const a=r*Math.PI/4+t*0.5;
+    ec.strokeStyle='#ffd166';ec.lineWidth=2;ec.globalAlpha=0.7;
+    ec.beginPath();ec.moveTo(Math.cos(a)*34,Math.sin(a)*34);ec.lineTo(Math.cos(a)*44,Math.sin(a)*44);ec.stroke();
+  }
+  ec.globalAlpha=1;ec.restore();
+  // arco iris
+  drawRainbow(ec,EW*0.5,EH*0.65,300,t);
+}
+
+function drawCloud(ctx,x,y,w,h,op){
+  ctx.save();ctx.globalAlpha=op;ctx.fillStyle='white';
+  ctx.beginPath();ctx.ellipse(x,y,w*0.5,h*0.5,0,0,Math.PI*2);ctx.fill();
+  ctx.beginPath();ctx.ellipse(x-w*0.22,y+h*0.1,w*0.35,h*0.42,0,0,Math.PI*2);ctx.fill();
+  ctx.beginPath();ctx.ellipse(x+w*0.22,y+h*0.05,w*0.32,h*0.38,0,0,Math.PI*2);ctx.fill();
+  ctx.restore();
+}
+
+function drawRainbow(ctx,x,y,r,t){
+  const colors=['#e63946','#ff8800','#ffd166','#06d6a0','#457b9d','#c77dff'];
+  ctx.save();ctx.globalAlpha=0.12+0.04*Math.sin(t);
+  colors.forEach((c,i)=>{
+    ctx.strokeStyle=c;ctx.lineWidth=12;
+    ctx.beginPath();ctx.arc(x,y,r-(i*12),Math.PI,0);ctx.stroke();
+  });
+  ctx.restore();
+}
+
+// Dibujar mascota como shape kawaii en canvas (simplificado para escena)
+function drawPet(ctx, pet, t){
+  ctx.save();
+  ctx.translate(pet.x, pet.y);
+  const bob = Math.sin(t*pet.bobSpeed + pet.bobOffset)*pet.bobAmp;
+  ctx.translate(0, bob);
+  if(pet.flip) ctx.scale(-1,1);
+  ctx.scale(pet.scale, pet.scale);
+  pet.draw(ctx, t);
+  ctx.restore();
+}
+
+// Pelota rebotando
+const ball = { x:450, y:EH*0.5, vx:2.2, vy:-3, radius:16, color:'#ff6eb4', t:0 };
+
+function updateBall(){
+  ball.x += ball.vx;
+  ball.vy += 0.18; // gravity
+  ball.y += ball.vy;
+  const ground = EH*0.65 - ball.radius - 10;
+  if(ball.y >= ground){ ball.y=ground; ball.vy*=-0.72; }
+  if(ball.x<ball.radius || ball.x>EW-ball.radius) ball.vx*=-1;
+}
+
+function drawBall(ctx){
+  ctx.save();
+  ctx.shadowColor='rgba(0,0,0,0.2)';ctx.shadowBlur=8;
+  ctx.fillStyle=ball.color;
+  ctx.beginPath();ctx.arc(ball.x,ball.y,ball.radius,0,Math.PI*2);ctx.fill();
+  ctx.fillStyle='rgba(255,255,255,0.5)';
+  ctx.beginPath();ctx.arc(ball.x-5,ball.y-5,6,0,Math.PI*2);ctx.fill();
+  ctx.restore();
+}
+
+// ——— Definición de cada mascota en escena ———
+const scenePets = [
+  // DOLY — perro blanco, corre hacia pelota
+  {
+    name:'Doly', x:100, y:EH*0.62, bobSpeed:3, bobOffset:0, bobAmp:5, scale:0.55, flip:false,
+    draw(ctx,t){
+      // orejas
+      ctx.fillStyle='#ddd';ctx.beginPath();ctx.ellipse(-36,0,14,24,(-0.2),0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#bbb';ctx.beginPath();ctx.ellipse(-36,0,8,16,(-0.2),0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#ddd';ctx.beginPath();ctx.ellipse(36,0,14,24,(0.2),0,Math.PI*2);ctx.fill();
+      // cuerpo
+      ctx.fillStyle='#f5f5f5';ctx.beginPath();ctx.ellipse(0,40,36,22,0,0,Math.PI*2);ctx.fill();
+      // cabeza
+      ctx.beginPath();ctx.ellipse(0,0,30,28,0,0,Math.PI*2);ctx.fill();
+      // ojos
+      ctx.fillStyle='#2c2c2c';ctx.beginPath();ctx.ellipse(-11,-8,6.5,7,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(11,-8,6.5,7,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='white';ctx.beginPath();ctx.arc(-9,-10,2.2,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.arc(13,-10,2.2,0,Math.PI*2);ctx.fill();
+      // mejillas
+      ctx.fillStyle='rgba(255,179,198,0.6)';ctx.beginPath();ctx.ellipse(-20,6,10,8,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(20,6,10,8,0,0,Math.PI*2);ctx.fill();
+      // nariz
+      ctx.fillStyle='#c84060';ctx.beginPath();ctx.ellipse(0,10,6,4.5,0,0,Math.PI*2);ctx.fill();
+      // patas corriendo
+      const leg = Math.sin(t*8)*18;
+      ctx.fillStyle='#eee';
+      ctx.beginPath();ctx.ellipse(-14,62+leg,9,7,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(14,62-leg,9,7,0,0,Math.PI*2);ctx.fill();
+      // cola
+      ctx.strokeStyle='#eee';ctx.lineWidth=8;ctx.lineCap='round';
+      ctx.beginPath();ctx.moveTo(-34,32);ctx.quadraticCurveTo(-54,18,-50,4);ctx.stroke();
+      // collar
+      ctx.strokeStyle='#ff6eb4';ctx.lineWidth=4;
+      ctx.beginPath();ctx.arc(0,18,22,2.6,0.5);ctx.stroke();
+    },
+    update(t){ 
+      // perseguir pelota
+      const dx = ball.x - this.x;
+      const speed = 1.4 + Math.abs(Math.sin(t*0.5))*0.6;
+      this.x += Math.sign(dx) * Math.min(speed, Math.abs(dx));
+      if(this.x < 60) this.x = 60;
+      if(this.x > EW-60) this.x = EW-60;
+      this.flip = dx < 0;
+    }
+  },
+  // YING — chihuahua blanco, da saltitos
+  {
+    name:'Ying', x:720, y:EH*0.62, bobSpeed:4, bobOffset:1, bobAmp:3, scale:0.45, flip:true,
+    draw(ctx,t){
+      // orejas enormes blancas
+      ctx.fillStyle='#f5f5f5';
+      ctx.beginPath();ctx.moveTo(-14,12);ctx.lineTo(-28,-46);ctx.lineTo(14,-4);ctx.closePath();ctx.fill();
+      ctx.beginPath();ctx.moveTo(14,12);ctx.lineTo(28,-46);ctx.lineTo(-14,-4);ctx.closePath();ctx.fill();
+      ctx.fillStyle='#f9b8c4';
+      ctx.beginPath();ctx.moveTo(-12,10);ctx.lineTo(-24,-40);ctx.lineTo(12,-4);ctx.closePath();ctx.fill();
+      ctx.beginPath();ctx.moveTo(12,10);ctx.lineTo(24,-40);ctx.lineTo(-12,-4);ctx.closePath();ctx.fill();
+      // cuerpo pequeño
+      ctx.fillStyle='#f5f5f5';ctx.beginPath();ctx.ellipse(0,44,22,17,0,0,Math.PI*2);ctx.fill();
+      // cabeza
+      ctx.beginPath();ctx.ellipse(0,8,26,24,0,0,Math.PI*2);ctx.fill();
+      // mejillas
+      ctx.fillStyle='rgba(255,179,198,0.7)';ctx.beginPath();ctx.ellipse(-19,14,10,8,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(19,14,10,8,0,0,Math.PI*2);ctx.fill();
+      // ojos grandes
+      ctx.fillStyle='#111';ctx.beginPath();ctx.ellipse(-9,4,9,10,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(9,4,9,10,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='white';ctx.beginPath();ctx.arc(-7,2,3.2,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.arc(11,2,3.2,0,Math.PI*2);ctx.fill();
+      // nariz
+      ctx.fillStyle='#e8808a';ctx.beginPath();ctx.ellipse(0,16,4,3,0,0,Math.PI*2);ctx.fill();
+      // patas saltando
+      const jump = Math.abs(Math.sin(t*5))*12;
+      ctx.fillStyle='#f5f5f5';
+      ctx.beginPath();ctx.ellipse(-13,58-jump,10,6,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(13,58+jump*0.5,10,6,0,0,Math.PI*2);ctx.fill();
+      // collar
+      ctx.strokeStyle='#e63946';ctx.lineWidth=3.5;
+      ctx.beginPath();ctx.arc(0,24,18,2.6,0.5);ctx.stroke();
+    },
+    update(t){ 
+      // sigue a Doly con retraso
+      const target = ball.x > EW/2 ? EW*0.78 : EW*0.22;
+      this.x += (target - this.x)*0.015;
+      this.flip = ball.x < this.x;
+    }
+  },
+  // POLLITO — hámster gordito, rueda por el pasto
+  {
+    name:'Pollito', x:EW*0.5, y:EH*0.63, bobSpeed:2, bobOffset:2, bobAmp:4, scale:0.5, flip:false,
+    draw(ctx,t){
+      const roll = t*2;
+      ctx.save();ctx.rotate(Math.sin(roll)*0.3);
+      // cachetes inflados
+      ctx.fillStyle='#ffd09e';ctx.beginPath();ctx.ellipse(-50,20,18,14,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(50,20,18,14,0,0,Math.PI*2);ctx.fill();
+      // cuerpo gordo
+      ctx.fillStyle='#f4a85a';ctx.beginPath();ctx.ellipse(0,36,42,30,0,0,Math.PI*2);ctx.fill();
+      // orejas
+      ctx.beginPath();ctx.ellipse(-22,-28,13,13,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(22,-28,13,13,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#f9b8c4';
+      ctx.beginPath();ctx.ellipse(-22,-28,7,7,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(22,-28,7,7,0,0,Math.PI*2);ctx.fill();
+      // cabeza
+      ctx.fillStyle='#f4a85a';ctx.beginPath();ctx.ellipse(0,0,30,28,0,0,Math.PI*2);ctx.fill();
+      // mejillas rosadas
+      ctx.fillStyle='rgba(255,179,198,0.8)';ctx.beginPath();ctx.ellipse(-18,8,13,10,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(18,8,13,10,0,0,Math.PI*2);ctx.fill();
+      // ojos
+      ctx.fillStyle='#1a1a1a';ctx.beginPath();ctx.ellipse(-10,-4,6.5,7,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(10,-4,6.5,7,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='white';ctx.beginPath();ctx.arc(-8,-6,2.3,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.arc(12,-6,2.3,0,Math.PI*2);ctx.fill();
+      // sonrisa grande
+      ctx.strokeStyle='#c06070';ctx.lineWidth=2;ctx.lineCap='round';
+      ctx.beginPath();ctx.arc(0,8,12,0.2,Math.PI-0.2);ctx.stroke();
+      // patitas
+      ctx.fillStyle='#f4a85a';
+      ctx.beginPath();ctx.ellipse(-18,60,10,6,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(18,60,10,6,0,0,Math.PI*2);ctx.fill();
+      ctx.restore();
+    },
+    update(t){ 
+      // rueda de un lado a otro siguiendo el pasto
+      this.x = EW*0.4 + Math.sin(t*0.6)*EW*0.15;
+      this.flip = Math.cos(t*0.6) < 0;
+    }
+  },
+  // PATITA — pato, aletea y se mueve
+  {
+    name:'Patita', x:200, y:EH*0.60, bobSpeed:3.5, bobOffset:3, bobAmp:6, scale:0.5, flip:false,
+    draw(ctx,t){
+      const wing = Math.sin(t*5)*20;
+      // alas
+      ctx.fillStyle='#ffd000';ctx.save();ctx.rotate(wing*Math.PI/180);
+      ctx.beginPath();ctx.ellipse(30,10,20,10,(-0.4),0,Math.PI*2);ctx.fill();ctx.restore();
+      ctx.fillStyle='#ffd000';ctx.save();ctx.rotate(-wing*Math.PI/180);
+      ctx.beginPath();ctx.ellipse(-30,10,20,10,(0.4),0,Math.PI*2);ctx.fill();ctx.restore();
+      // cuerpo
+      ctx.fillStyle='#ffe566';ctx.beginPath();ctx.ellipse(0,30,33,26,0,0,Math.PI*2);ctx.fill();
+      // cabeza
+      ctx.beginPath();ctx.ellipse(0,-6,26,25,0,0,Math.PI*2);ctx.fill();
+      // pico
+      ctx.fillStyle='#ff9900';ctx.beginPath();ctx.ellipse(22,-6,15,8,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#ff7700';ctx.beginPath();ctx.ellipse(22,-2,15,7,0,0,Math.PI*2);ctx.fill();
+      // ojo
+      ctx.fillStyle='#1a1a1a';ctx.beginPath();ctx.ellipse(-8,-12,6.5,7,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='white';ctx.beginPath();ctx.arc(-6,-14,2.3,0,Math.PI*2);ctx.fill();
+      // mejilla
+      ctx.fillStyle='rgba(255,179,198,0.7)';ctx.beginPath();ctx.ellipse(-18,0,9,7,0,0,Math.PI*2);ctx.fill();
+      // patitas
+      ctx.fillStyle='#ff9900';
+      ctx.beginPath();ctx.ellipse(-12,56,14,8,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(14,56,14,8,0,0,Math.PI*2);ctx.fill();
+    },
+    update(t){
+      // vuela de izq a der arriba del suelo
+      this.x = EW*0.18 + Math.sin(t*0.4+1)*EW*0.12;
+      this.y = EH*0.55 + Math.sin(t*0.7)*15;
+      this.flip = Math.cos(t*0.4+1) < 0;
+    }
+  },
+  // NAGUINI — serpiente, ondula por el pasto
+  {
+    name:'Naguini', x:EW*0.7, y:EH*0.67, bobSpeed:1, bobOffset:4, bobAmp:2, scale:0.6, flip:false,
+    draw(ctx,t){
+      // cuerpo ondulante largo
+      ctx.strokeStyle='#f0e042';ctx.lineWidth=20;ctx.lineCap='round';
+      ctx.beginPath();
+      const ox = Math.sin(t*2)*30;
+      ctx.moveTo(-80+ox, 20);
+      ctx.bezierCurveTo(-40+ox,10+Math.sin(t*3)*12, 30-ox,30+Math.sin(t*2.5)*10, 70-ox,15);
+      ctx.stroke();
+      // manchas negras
+      ctx.strokeStyle='rgba(20,20,20,0.7)';ctx.lineWidth=8;
+      ctx.setLineDash([14,18]);ctx.lineDashOffset=-t*8;
+      ctx.beginPath();ctx.moveTo(-80+ox,20);ctx.bezierCurveTo(-40+ox,10+Math.sin(t*3)*12, 30-ox,30+Math.sin(t*2.5)*10, 70-ox,15);ctx.stroke();
+      ctx.setLineDash([]);
+      // cabeza
+      ctx.fillStyle='#f0e042';ctx.beginPath();ctx.ellipse(70-ox,15,23,19,0,0,Math.PI*2);ctx.fill();
+      // ojos
+      ctx.fillStyle='#111';ctx.beginPath();ctx.ellipse(62-ox,10,7,7.5,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(78-ox,10,7,7.5,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#c8a000';ctx.beginPath();ctx.ellipse(62-ox,10,4,5.5,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(78-ox,10,4,5.5,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#050505';ctx.beginPath();ctx.ellipse(62-ox,10,1.6,4,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(78-ox,10,1.6,4,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='white';ctx.beginPath();ctx.arc(63.5-ox,8,1.8,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.arc(79.5-ox,8,1.8,0,Math.PI*2);ctx.fill();
+      // lengua
+      ctx.strokeStyle='#e63946';ctx.lineWidth=2;
+      ctx.beginPath();ctx.moveTo(90-ox,14);ctx.lineTo(93-ox,20);ctx.lineTo(90-ox,26);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(96-ox,14);ctx.lineTo(93-ox,20);ctx.lineTo(96-ox,26);ctx.stroke();
+    },
+    update(t){ this.x = EW*0.58 + Math.sin(t*0.35)*EW*0.15; }
+  },
+  // ALIKA — husky, corre de un lado a otro
+  {
+    name:'Alika', x:EW*0.85, y:EH*0.62, bobSpeed:4, bobOffset:5, bobAmp:4, scale:0.5, flip:false,
+    draw(ctx,t){
+      const run = Math.sin(t*7)*16;
+      // orejas puntiagudas
+      ctx.fillStyle='#444';
+      ctx.beginPath();ctx.moveTo(-14,12);ctx.lineTo(-22,-28);ctx.lineTo(6,-2);ctx.closePath();ctx.fill();
+      ctx.beginPath();ctx.moveTo(14,12);ctx.lineTo(22,-28);ctx.lineTo(-6,-2);ctx.closePath();ctx.fill();
+      ctx.fillStyle='#e8e8e8';
+      ctx.beginPath();ctx.moveTo(-12,10);ctx.lineTo(-18,-22);ctx.lineTo(4,-2);ctx.closePath();ctx.fill();
+      ctx.beginPath();ctx.moveTo(12,10);ctx.lineTo(18,-22);ctx.lineTo(-4,-2);ctx.closePath();ctx.fill();
+      // cuerpo
+      ctx.fillStyle='#555';ctx.beginPath();ctx.ellipse(0,40,32,22,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#e8e8e8';ctx.beginPath();ctx.ellipse(0,46,26,14,0,0,Math.PI*2);ctx.fill();
+      // cabeza
+      ctx.fillStyle='#555';ctx.beginPath();ctx.ellipse(0,0,30,28,0,0,Math.PI*2);ctx.fill();
+      // máscara blanca
+      ctx.fillStyle='#e8e8e8';ctx.beginPath();ctx.ellipse(0,8,22,18,0,0,Math.PI*2);ctx.fill();
+      // antifaz
+      ctx.fillStyle='#2a2a2a';ctx.beginPath();ctx.ellipse(-12,0,13,9,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(12,0,13,9,0,0,Math.PI*2);ctx.fill();
+      // ojos azules
+      ctx.fillStyle='#1a7fff';ctx.beginPath();ctx.ellipse(-12,0,7.5,8,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(12,0,7.5,8,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='white';ctx.beginPath();ctx.arc(-10,-2.5,2.2,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.arc(14,-2.5,2.2,0,Math.PI*2);ctx.fill();
+      // nariz
+      ctx.fillStyle='#111';ctx.beginPath();ctx.ellipse(0,12,6.5,5,0,0,Math.PI*2);ctx.fill();
+      // patas corriendo
+      ctx.fillStyle='#555';
+      ctx.beginPath();ctx.ellipse(-14,60+run,12,7,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(14,60-run,12,7,0,0,Math.PI*2);ctx.fill();
+      // cola esponjosa
+      ctx.strokeStyle='#555';ctx.lineWidth=12;ctx.lineCap='round';
+      ctx.beginPath();ctx.moveTo(-30,34);ctx.quadraticCurveTo(-50,20,-46,4);ctx.stroke();
+      ctx.strokeStyle='#e8e8e8';ctx.lineWidth=6;
+      ctx.beginPath();ctx.moveTo(-30,34);ctx.quadraticCurveTo(-50,20,-46,4);ctx.stroke();
+      // collar
+      ctx.strokeStyle='#06d6a0';ctx.lineWidth=4;
+      ctx.beginPath();ctx.arc(0,18,22,2.6,0.5);ctx.stroke();
+    },
+    update(t){ 
+      // carreras de lado a lado
+      this.x = EW*0.82 + Math.sin(t*0.55+2)*EW*0.1;
+      this.flip = Math.cos(t*0.55+2) < 0;
+    }
+  },
+  // NICKY — viejo pastor inglés, camina lento y majestuoso
+  {
+    name:'Nicky', x:EW*0.3, y:EH*0.62, bobSpeed:2, bobOffset:6, bobAmp:5, scale:0.55, flip:false,
+    draw(ctx,t){
+      const walk = Math.sin(t*3)*10;
+      // halo esponjoso
+      ctx.fillStyle='rgba(220,220,220,0.25)';ctx.beginPath();ctx.ellipse(0,10,46,40,0,0,Math.PI*2);ctx.fill();
+      // mancha negra izq
+      ctx.fillStyle='#222';ctx.beginPath();ctx.ellipse(-18,-14,22,18,0,0,Math.PI*2);ctx.fill();
+      // orejas caídas
+      ctx.fillStyle='#e8e8e8';ctx.beginPath();ctx.ellipse(-34,4,16,28,(-0.15),0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#222';ctx.beginPath();ctx.ellipse(34,4,16,28,(0.15),0,Math.PI*2);ctx.fill();
+      // cuerpo esponjoso
+      ctx.fillStyle='#e8e8e8';ctx.beginPath();ctx.ellipse(0,44,38,26,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#222';ctx.beginPath();ctx.ellipse(-18,42,18,16,0,0,Math.PI*2);ctx.fill();
+      // cabeza
+      ctx.fillStyle='#e8e8e8';ctx.beginPath();ctx.ellipse(0,4,30,28,0,0,Math.PI*2);ctx.fill();
+      // flequillo
+      ctx.fillStyle='#222';ctx.beginPath();ctx.ellipse(-14,-4,14,12,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#e8e8e8';ctx.beginPath();ctx.ellipse(8,0,22,10,0.2,0,Math.PI*2);ctx.fill();
+      // ojos bajo flequillo
+      ctx.fillStyle='#3d2800';ctx.beginPath();ctx.ellipse(-10,8,6,6.5,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(12,8,6,6.5,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='white';ctx.beginPath();ctx.arc(-8,6,2,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.arc(14,6,2,0,Math.PI*2);ctx.fill();
+      // nariz
+      ctx.fillStyle='#111';ctx.beginPath();ctx.ellipse(0,18,7,6,0,0,Math.PI*2);ctx.fill();
+      // lengua feliz
+      ctx.fillStyle='#ff6b8a';ctx.beginPath();ctx.ellipse(0,26,7,6,0,0,Math.PI*2);ctx.fill();
+      // patas
+      ctx.fillStyle='#e8e8e8';
+      ctx.beginPath();ctx.ellipse(-16,66+walk,14,8,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(16,66-walk,14,8,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#222';ctx.beginPath();ctx.ellipse(-16,66+walk,10,5,0,0,Math.PI*2);ctx.fill();
+      // cola corta
+      ctx.fillStyle='#e8e8e8';ctx.beginPath();ctx.ellipse(-36,40,12,10,0,0,Math.PI*2);ctx.fill();
+      // collar
+      ctx.strokeStyle='#c77dff';ctx.lineWidth=4;
+      ctx.beginPath();ctx.arc(0,28,22,2.6,0.5);ctx.stroke();
+    },
+    update(t){ 
+      this.x = EW*0.28 + Math.sin(t*0.28+0.5)*EW*0.12;
+      this.flip = Math.cos(t*0.28+0.5) < 0;
+    }
+  },
+  // ASHOKA — gato negro, da volteretas y observa
+  {
+    name:'Ashoka', x:EW*0.55, y:EH*0.62, bobSpeed:2.5, bobOffset:7, bobAmp:5, scale:0.5, flip:false,
+    draw(ctx,t){
+      const stretch = Math.sin(t*1.5)*0.1;
+      // orejas
+      ctx.fillStyle='#0d0d1e';
+      ctx.beginPath();ctx.moveTo(-12,8);ctx.lineTo(-22,-30);ctx.lineTo(6,-2);ctx.closePath();ctx.fill();
+      ctx.beginPath();ctx.moveTo(12,8);ctx.lineTo(22,-30);ctx.lineTo(-6,-2);ctx.closePath();ctx.fill();
+      // cuerpo
+      ctx.beginPath();ctx.ellipse(0,40,32,22,0,0,Math.PI*2);ctx.fill();
+      // cabeza
+      ctx.beginPath();ctx.ellipse(0,0,(30+stretch*10),(28-stretch*8),0,0,Math.PI*2);ctx.fill();
+      // ojos verdes
+      ctx.fillStyle='#00cc66';ctx.beginPath();ctx.ellipse(-12,0,8.5,9,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(12,0,8.5,9,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#008844';ctx.beginPath();ctx.ellipse(-12,0,5.5,6.5,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(12,0,5.5,6.5,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#050505';ctx.beginPath();ctx.ellipse(-12,0,2,5.5,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(12,0,2,5.5,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='white';ctx.beginPath();ctx.arc(-10,-2.5,1.8,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.arc(14,-2.5,1.8,0,Math.PI*2);ctx.fill();
+      // nariz
+      ctx.fillStyle='#ff8fa3';
+      ctx.beginPath();ctx.moveTo(0,8);ctx.lineTo(-4,12);ctx.lineTo(4,12);ctx.closePath();ctx.fill();
+      // bigotes
+      ctx.strokeStyle='white';ctx.lineWidth=1.3;
+      ctx.beginPath();ctx.moveTo(-22,8);ctx.lineTo(-6,10);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(-22,12);ctx.lineTo(-6,12);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(22,8);ctx.lineTo(6,10);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(22,12);ctx.lineTo(6,12);ctx.stroke();
+      // patas
+      ctx.fillStyle='#0d0d1e';
+      ctx.beginPath();ctx.ellipse(-14,60,12,7,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(14,60,12,7,0,0,Math.PI*2);ctx.fill();
+      // cola curva
+      ctx.strokeStyle='#0d0d1e';ctx.lineWidth=10;ctx.lineCap='round';
+      ctx.beginPath();ctx.moveTo(30,32);ctx.quadraticCurveTo(52,18,48,2);ctx.stroke();
+      // collar
+      ctx.strokeStyle='#c77dff';ctx.lineWidth=3.5;
+      ctx.beginPath();ctx.arc(0,16,22,2.6,0.5);ctx.stroke();
+    },
+    update(t){ 
+      this.x = EW*0.5 + Math.sin(t*0.5+3)*EW*0.08;
+      this.y = EH*0.62 + Math.sin(t*1.5)*4;
+      this.flip = Math.sin(t*0.5+3) < 0;
+    }
+  },
+  // CERSI — gata calico, persigue mariposa imaginaria
+  {
+    name:'Cersi', x:EW*0.65, y:EH*0.62, bobSpeed:3, bobOffset:8, bobAmp:7, scale:0.48, flip:false,
+    draw(ctx,t){
+      const paw = Math.sin(t*3.5)*15; // zarpazo
+      // oreja blanca izq
+      ctx.fillStyle='#f5e8d0';ctx.beginPath();ctx.moveTo(-14,8);ctx.lineTo(-24,-30);ctx.lineTo(6,-2);ctx.closePath();ctx.fill();
+      ctx.fillStyle='#f9b8c4';ctx.beginPath();ctx.moveTo(-13,8);ctx.lineTo(-22,-24);ctx.lineTo(5,-2);ctx.closePath();ctx.fill();
+      // oreja naranja der
+      ctx.fillStyle='#e8803a';ctx.beginPath();ctx.moveTo(14,8);ctx.lineTo(24,-30);ctx.lineTo(-6,-2);ctx.closePath();ctx.fill();
+      // cuerpo
+      ctx.fillStyle='#f5e8d0';ctx.beginPath();ctx.ellipse(0,40,32,22,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#1a1a1a';ctx.beginPath();ctx.ellipse(-14,38,14,12,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#e8803a';ctx.beginPath();ctx.ellipse(14,44,16,10,0,0,Math.PI*2);ctx.fill();
+      // cabeza
+      ctx.fillStyle='#f5e8d0';ctx.beginPath();ctx.ellipse(0,0,30,28,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#e8803a';ctx.beginPath();ctx.ellipse(14,-2,18,15,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#1a1a1a';ctx.beginPath();ctx.ellipse(-14,-4,14,13,0,0,Math.PI*2);ctx.fill();
+      // ojos ámbar
+      ctx.fillStyle='#d4860a';ctx.beginPath();ctx.ellipse(-12,0,8,8.5,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(12,0,8,8.5,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#060606';ctx.beginPath();ctx.ellipse(-12,0,2.2,6,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(12,0,2.2,6,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='white';ctx.beginPath();ctx.arc(-10,-2.5,2.2,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.arc(14,-2.5,2.2,0,Math.PI*2);ctx.fill();
+      // nariz
+      ctx.fillStyle='#e8808a';ctx.beginPath();ctx.moveTo(0,8);ctx.lineTo(-4,12);ctx.lineTo(4,12);ctx.closePath();ctx.fill();
+      // bigotes
+      ctx.strokeStyle='#777';ctx.lineWidth=1.2;
+      ctx.beginPath();ctx.moveTo(-22,8);ctx.lineTo(-6,10);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(-22,12);ctx.lineTo(-6,12);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(22,8);ctx.lineTo(6,10);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(22,12);ctx.lineTo(6,12);ctx.stroke();
+      // pata delantera en zarpazo
+      ctx.fillStyle='#f5e8d0';
+      ctx.beginPath();ctx.ellipse(-24+paw*0.5, 30-paw, 10, 7, -0.3, 0, Math.PI*2);ctx.fill();
+      // patas
+      ctx.beginPath();ctx.ellipse(-14,60,12,7,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(14,60,12,7,0,0,Math.PI*2);ctx.fill();
+      // cola naranja
+      ctx.strokeStyle='#e8803a';ctx.lineWidth=9;ctx.lineCap='round';
+      ctx.beginPath();ctx.moveTo(30,32);ctx.quadraticCurveTo(52,18,48,2);ctx.stroke();
+      // collar
+      ctx.strokeStyle='#ff6eb4';ctx.lineWidth=3.5;
+      ctx.beginPath();ctx.arc(0,16,22,2.6,0.5);ctx.stroke();
+    },
+    update(t){ 
+      this.x = EW*0.63 + Math.sin(t*0.6+4)*EW*0.1;
+      this.y = EH*0.62 + Math.cos(t*1.2)*8;
+      this.flip = Math.sin(t*0.6+4) < 0;
+    }
+  },
+  // MILES — gato negro peludo, duerme y se estira
+  {
+    name:'Miles', x:EW*0.12, y:EH*0.64, bobSpeed:0.8, bobOffset:9, bobAmp:3, scale:0.52, flip:false,
+    draw(ctx,t){
+      const stretch = Math.sin(t*0.4)*0.15;
+      // pelo esponjoso extra
+      ctx.fillStyle='rgba(8,8,16,0.2)';ctx.beginPath();ctx.ellipse(0,0,52,46,0,0,Math.PI*2);ctx.fill();
+      // picos de pelo
+      ctx.fillStyle='#080810';
+      ctx.beginPath();ctx.moveTo(-20,-16);ctx.lineTo(-28,-44);ctx.lineTo(-6,-22);ctx.closePath();ctx.fill();
+      ctx.beginPath();ctx.moveTo(20,-16);ctx.lineTo(28,-44);ctx.lineTo(6,-22);ctx.closePath();ctx.fill();
+      ctx.beginPath();ctx.moveTo(0,-24);ctx.lineTo(2,-52);ctx.lineTo(12,-26);ctx.closePath();ctx.fill();
+      // cuerpo estirado (durmiendo)
+      ctx.fillStyle='#111122';ctx.beginPath();ctx.ellipse(0,50,(40+stretch*20),20,0,0,Math.PI*2);ctx.fill();
+      // orejas
+      ctx.beginPath();ctx.moveTo(-14,8);ctx.lineTo(-22,-28);ctx.lineTo(6,-2);ctx.closePath();ctx.fill();
+      ctx.beginPath();ctx.moveTo(14,8);ctx.lineTo(22,-28);ctx.lineTo(-6,-2);ctx.closePath();ctx.fill();
+      // cabeza
+      ctx.beginPath();ctx.ellipse(0,0,(30+stretch*5),(28-stretch*5),0,0,Math.PI*2);ctx.fill();
+      // ojos dorados (semicerrados, soñoliento)
+      ctx.fillStyle='#cc9900';ctx.beginPath();ctx.ellipse(-12,0,9,4,0,0,Math.PI*2);ctx.fill(); // ojo entrecerrado
+      ctx.beginPath();ctx.ellipse(12,0,9,4,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#050505';ctx.beginPath();ctx.ellipse(-12,0,9,1.5,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(12,0,9,1.5,0,0,Math.PI*2);ctx.fill();
+      // nariz
+      ctx.fillStyle='#ff8fa3';ctx.beginPath();ctx.moveTo(0,8);ctx.lineTo(-4,12);ctx.lineTo(4,12);ctx.closePath();ctx.fill();
+      // bigotes prominentes
+      ctx.strokeStyle='white';ctx.lineWidth=1.6;
+      ctx.beginPath();ctx.moveTo(-26,6);ctx.lineTo(-6,8);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(-26,11);ctx.lineTo(-6,11);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(-26,16);ctx.lineTo(-6,14);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(26,6);ctx.lineTo(6,8);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(26,11);ctx.lineTo(6,11);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(26,16);ctx.lineTo(6,14);ctx.stroke();
+      // cola grande
+      ctx.strokeStyle='#111122';ctx.lineWidth=16;ctx.lineCap='round';
+      ctx.beginPath();ctx.moveTo(30,40);ctx.quadraticCurveTo(56,26,52,6);ctx.stroke();
+      ctx.strokeStyle='#080810';ctx.lineWidth=8;
+      ctx.beginPath();ctx.moveTo(30,40);ctx.quadraticCurveTo(56,26,52,6);ctx.stroke();
+      // zzz flotantes
+      const zOp = 0.4+Math.sin(t*1.2)*0.3;
+      ctx.fillStyle=`rgba(100,100,200,${zOp})`;
+      ctx.font='bold 14px serif';ctx.textAlign='center';
+      ctx.fillText('z',40+Math.sin(t)*5,-16+Math.sin(t)*3);
+      ctx.font='bold 10px serif';
+      ctx.fillText('z',52+Math.sin(t+1)*4,-28+Math.sin(t+1)*3);
+    },
+    update(t){ 
+      // apenas se mueve, está descansando
+      this.x = EW*0.1 + Math.sin(t*0.15)*20;
+    }
+  },
+  // LAGERTA — gata blanca, explora curiosa
+  {
+    name:'Lagerta', x:EW*0.78, y:EH*0.62, bobSpeed:3, bobOffset:10, bobAmp:5, scale:0.5, flip:false,
+    draw(ctx,t){
+      const tilt = Math.sin(t*2)*0.2;
+      ctx.save();ctx.rotate(tilt);
+      // orejas
+      ctx.fillStyle='#f0f0f0';ctx.beginPath();ctx.moveTo(-14,8);ctx.lineTo(-24,-30);ctx.lineTo(6,-2);ctx.closePath();ctx.fill();
+      ctx.fillStyle='#f9b8c4';ctx.beginPath();ctx.moveTo(-13,8);ctx.lineTo(-22,-24);ctx.lineTo(5,-2);ctx.closePath();ctx.fill();
+      ctx.fillStyle='#f0f0f0';ctx.beginPath();ctx.moveTo(14,8);ctx.lineTo(24,-30);ctx.lineTo(-6,-2);ctx.closePath();ctx.fill();
+      ctx.fillStyle='#f9b8c4';ctx.beginPath();ctx.moveTo(13,8);ctx.lineTo(22,-24);ctx.lineTo(-5,-2);ctx.closePath();ctx.fill();
+      // cuerpo
+      ctx.fillStyle='#f8f8f8';ctx.beginPath();ctx.ellipse(0,40,32,22,0,0,Math.PI*2);ctx.fill();
+      // cabeza
+      ctx.beginPath();ctx.ellipse(0,0,30,28,0,0,Math.PI*2);ctx.fill();
+      // ojo izq normal azul
+      ctx.fillStyle='#2288ff';ctx.beginPath();ctx.ellipse(-12,-3,8.5,9,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#1166dd';ctx.beginPath();ctx.ellipse(-12,-3,5.5,6.5,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#080808';ctx.beginPath();ctx.ellipse(-12,-3,2.2,6,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='white';ctx.beginPath();ctx.arc(-10,-5.5,2.2,0,Math.PI*2);ctx.fill();
+      // ojo der bisco
+      ctx.fillStyle='#2288ff';ctx.beginPath();ctx.ellipse(13,-5,8.5,9,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#1166dd';ctx.beginPath();ctx.ellipse(13,-5,5.5,6.5,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#080808';ctx.beginPath();ctx.ellipse(11,-6.5,2.2,6,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='white';ctx.beginPath();ctx.arc(11.5,-8.5,2.2,0,Math.PI*2);ctx.fill();
+      // mejillas
+      ctx.fillStyle='rgba(255,179,198,0.75)';ctx.beginPath();ctx.ellipse(-20,8,11,9,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(20,8,11,9,0,0,Math.PI*2);ctx.fill();
+      // nariz
+      ctx.fillStyle='#ffb3c6';ctx.beginPath();ctx.moveTo(0,8);ctx.lineTo(-4,12);ctx.lineTo(4,12);ctx.closePath();ctx.fill();
+      // bigotes
+      ctx.strokeStyle='#ddd';ctx.lineWidth=1.3;
+      ctx.beginPath();ctx.moveTo(-22,8);ctx.lineTo(-6,10);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(-22,12);ctx.lineTo(-6,12);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(22,8);ctx.lineTo(6,10);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(22,12);ctx.lineTo(6,12);ctx.stroke();
+      // patas
+      ctx.fillStyle='#f8f8f8';
+      ctx.beginPath();ctx.ellipse(-14,60,12,7,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(14,60,12,7,0,0,Math.PI*2);ctx.fill();
+      // cola
+      ctx.strokeStyle='#f0f0f0';ctx.lineWidth=9;ctx.lineCap='round';
+      ctx.beginPath();ctx.moveTo(30,32);ctx.quadraticCurveTo(52,18,48,2);ctx.stroke();
+      // collar dorado
+      ctx.strokeStyle='#ffd166';ctx.lineWidth=3.5;
+      ctx.beginPath();ctx.arc(0,16,22,2.6,0.5);ctx.stroke();
+      ctx.restore();
+    },
+    update(t){ 
+      this.x = EW*0.75 + Math.sin(t*0.45+6)*EW*0.1;
+      this.flip = Math.sin(t*0.45+6) < 0;
+    }
+  },
+  // NAMI — gata atigrada, caza mariposa
+  {
+    name:'Nami', x:EW*0.45, y:EH*0.62, bobSpeed:3.5, bobOffset:11, bobAmp:6, scale:0.48, flip:false,
+    draw(ctx,t){
+      const leap = Math.abs(Math.sin(t*2.5))*10;
+      // orejas
+      ctx.fillStyle='#888';ctx.beginPath();ctx.moveTo(-14,8);ctx.lineTo(-24,-30);ctx.lineTo(6,-2);ctx.closePath();ctx.fill();
+      ctx.fillStyle='#f9b8c4';ctx.beginPath();ctx.moveTo(-13,8);ctx.lineTo(-22,-24);ctx.lineTo(5,-2);ctx.closePath();ctx.fill();
+      ctx.fillStyle='#888';ctx.beginPath();ctx.moveTo(14,8);ctx.lineTo(24,-30);ctx.lineTo(-6,-2);ctx.closePath();ctx.fill();
+      ctx.fillStyle='#f9b8c4';ctx.beginPath();ctx.moveTo(13,8);ctx.lineTo(22,-24);ctx.lineTo(-5,-2);ctx.closePath();ctx.fill();
+      // cuerpo atigrado
+      ctx.fillStyle='#9a9a9a';ctx.beginPath();ctx.ellipse(0,40,32,22,0,0,Math.PI*2);ctx.fill();
+      // barriga blanca
+      ctx.fillStyle='#f5f5f5';ctx.beginPath();ctx.ellipse(0,46,22,14,0,0,Math.PI*2);ctx.fill();
+      // rayas cuerpo
+      ctx.strokeStyle='#555';ctx.lineWidth=3.5;ctx.lineCap='round';
+      ctx.beginPath();ctx.moveTo(-26,26);ctx.quadraticCurveTo(-18,18,-20,10);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(-18,34);ctx.quadraticCurveTo(-10,24,-12,16);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(26,26);ctx.quadraticCurveTo(18,18,20,10);ctx.stroke();
+      // cabeza
+      ctx.fillStyle='#9a9a9a';ctx.beginPath();ctx.ellipse(0,0,30,28,0,0,Math.PI*2);ctx.fill();
+      // hocico blanco
+      ctx.fillStyle='#f5f5f5';ctx.beginPath();ctx.ellipse(0,10,19,13,0,0,Math.PI*2);ctx.fill();
+      // rayas cabeza
+      ctx.strokeStyle='#555';ctx.lineWidth=2.5;
+      ctx.beginPath();ctx.moveTo(-14,-16);ctx.quadraticCurveTo(-10,-24,-12,-32);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(0,-18);ctx.quadraticCurveTo(0,-26,0,-36);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(14,-16);ctx.quadraticCurveTo(10,-24,12,-32);ctx.stroke();
+      // marca M
+      ctx.beginPath();ctx.moveTo(-16,-8);ctx.quadraticCurveTo(-8,-14,0,-9);ctx.quadraticCurveTo(8,-14,16,-8);ctx.stroke();
+      // ojos verdes
+      ctx.fillStyle='#4caf50';ctx.beginPath();ctx.ellipse(-12,0,8.5,9,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(12,0,8.5,9,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='#080808';ctx.beginPath();ctx.ellipse(-12,0,2.2,6.5,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(12,0,2.2,6.5,0,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle='white';ctx.beginPath();ctx.arc(-10,-2.5,2.2,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.arc(14,-2.5,2.2,0,Math.PI*2);ctx.fill();
+      // mejillas
+      ctx.fillStyle='rgba(255,179,198,0.6)';ctx.beginPath();ctx.ellipse(-20,8,10,8,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(20,8,10,8,0,0,Math.PI*2);ctx.fill();
+      // nariz
+      ctx.fillStyle='#e8808a';ctx.beginPath();ctx.moveTo(0,10);ctx.lineTo(-4,14);ctx.lineTo(4,14);ctx.closePath();ctx.fill();
+      // bigotes
+      ctx.strokeStyle='#aaa';ctx.lineWidth=1.3;
+      ctx.beginPath();ctx.moveTo(-22,10);ctx.lineTo(-6,11);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(-22,14);ctx.lineTo(-6,14);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(22,10);ctx.lineTo(6,11);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(22,14);ctx.lineTo(6,14);ctx.stroke();
+      // patas (una arriba cazando)
+      ctx.fillStyle='#9a9a9a';
+      ctx.beginPath();ctx.ellipse(-14,60+leap,12,7,0,0,Math.PI*2);ctx.fill();
+      ctx.beginPath();ctx.ellipse(14,60,12,7,0,0,Math.PI*2);ctx.fill();
+      // pata delantera cazando
+      ctx.beginPath();ctx.ellipse(-28,-10-leap,10,6,-0.5,0,Math.PI*2);ctx.fill();
+      // cola atigrada
+      ctx.strokeStyle='#9a9a9a';ctx.lineWidth=11;ctx.lineCap='round';
+      ctx.beginPath();ctx.moveTo(30,32);ctx.quadraticCurveTo(52,18,48,2);ctx.stroke();
+      ctx.strokeStyle='#666';ctx.lineWidth=5;ctx.setLineDash([7,4]);
+      ctx.beginPath();ctx.moveTo(30,32);ctx.quadraticCurveTo(52,18,48,2);ctx.stroke();
+      ctx.setLineDash([]);
+      // collar teal
+      ctx.strokeStyle='#20b2aa';ctx.lineWidth=3.5;
+      ctx.beginPath();ctx.arc(0,16,22,2.6,0.5);ctx.stroke();
+    },
+    update(t){ 
+      this.x = EW*0.42 + Math.sin(t*0.7+5)*EW*0.09;
+      this.y = EH*0.62 - Math.abs(Math.sin(t*2.5))*20;
+      this.flip = Math.sin(t*0.7+5) < 0;
+    }
+  }
+];
+
+// Mariposa
+const butterfly = { x:300, y:200, tx:300, ty:200, timer:0 };
+function updateButterfly(t){
+  butterfly.timer--;
+  if(butterfly.timer<=0){
+    butterfly.tx = 80+Math.random()*(EW-160);
+    butterfly.ty = EH*0.1+Math.random()*EH*0.35;
+    butterfly.timer = 80+Math.random()*120;
+  }
+  butterfly.x += (butterfly.tx-butterfly.x)*0.03;
+  butterfly.y += (butterfly.ty-butterfly.y)*0.03;
+}
+function drawButterfly(ctx,t){
+  ctx.save();ctx.translate(butterfly.x,butterfly.y);
+  const flap=Math.sin(t*8)*0.8;
+  ctx.save();ctx.rotate(-flap);
+  ctx.fillStyle='rgba(255,110,180,0.8)';ctx.beginPath();ctx.ellipse(-10,0,16,10,0,0,Math.PI*2);ctx.fill();
+  ctx.restore();ctx.save();ctx.rotate(flap);
+  ctx.fillStyle='rgba(255,110,180,0.8)';ctx.beginPath();ctx.ellipse(10,0,16,10,0,0,Math.PI*2);ctx.fill();
+  ctx.restore();
+  ctx.fillStyle='#333';ctx.beginPath();ctx.ellipse(0,0,3,10,0,0,Math.PI*2);ctx.fill();
+  ctx.strokeStyle='#333';ctx.lineWidth=1;
+  ctx.beginPath();ctx.moveTo(0,-10);ctx.lineTo(-5,-18);ctx.moveTo(0,-10);ctx.lineTo(5,-18);ctx.stroke();
+  ctx.restore();
+}
+
+// Nube de flores
+function drawFlowers(t){
+  const flowerPos=[[150,EH*0.66],[320,EH*0.68],[500,EH*0.66],[650,EH*0.68],[820,EH*0.67]];
+  flowerPos.forEach((pos,i)=>{
+    const bob=Math.sin(t*1.5+i)*3;
+    ctx.save();ctx.translate(pos[0],pos[1]+bob);
+    const cols=['#ff6eb4','#ffd166','#ff8fc4','#c77dff','#ff6eb4'];
+    ctx.fillStyle=cols[i];
+    for(let p=0;p<5;p++){
+      const a=p*Math.PI*2/5;
+      ctx.beginPath();ctx.ellipse(Math.cos(a)*6,Math.sin(a)*6,5,5,0,0,Math.PI*2);ctx.fill();
+    }
+    ctx.fillStyle='#ffd166';ctx.beginPath();ctx.arc(0,0,4,0,Math.PI*2);ctx.fill();
+    ctx.restore();
+  });
+}
+
+// Dibujar etiqueta nombre sobre cada mascota
+function drawLabel(ctx, pet, t){
+  ctx.save();
+  ctx.translate(pet.x, pet.y - 90*pet.scale - 10 + Math.sin(t*pet.bobSpeed+pet.bobOffset)*pet.bobAmp);
+  ctx.fillStyle='rgba(255,255,255,0.85)';
+  ctx.strokeStyle='rgba(255,110,180,0.4)';ctx.lineWidth=1.5;
+  ctx.beginPath();
+  const tw=ctx.measureText(pet.name).width+16;
+  ctx.roundRect(-tw/2,-14,tw,22,10);ctx.fill();ctx.stroke();
+  ctx.fillStyle='#1d3557';ctx.font='bold 11px Nunito,sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
+  ctx.fillText(pet.name,0,0);
+  ctx.restore();
+}
+
+function escenaLoop(ts){
+  eTime = ts * 0.001;
+  ec.clearRect(0,0,EW,EH);
+  drawGrass(eTime);
+  drawFlowers(eTime);
+  updateBall();
+  drawBall(ec);
+  updateButterfly(eTime);
+  drawButterfly(ec, eTime);
+  // actualizar y dibujar mascotas
+  scenePets.forEach(pet=>{
+    pet.update(eTime);
+    drawPet(ec, pet, eTime);
+  });
+  // etiquetas de nombres encima de todo
+  scenePets.forEach(pet=> drawLabel(ec, pet, eTime));
+  // partículas flotantes en escena
+  sceneParticles.forEach(p=>{
+    p.x += p.drift; p.y -= p.speed;
+    if(p.y < -20){ p.y = EH*0.6; p.x=Math.random()*EW; }
+    ec.save();ec.globalAlpha=p.opacity;
+    ec.font=p.size+'px serif';ec.textAlign='center';ec.textBaseline='middle';
+    ec.fillText(p.emoji,p.x,p.y);
+    ec.restore();
+  });
+  requestAnimationFrame(escenaLoop);
+}
+requestAnimationFrame(escenaLoop);
+
+// MINI CANVAS PINTURA
+const drawCanvas=document.getElementById('draw-canvas');
+const dCtx=drawCanvas.getContext('2d');
+let painting=false,currentColor='#e63946',brushSize=6;
+dCtx.fillStyle='#fff9f0';dCtx.fillRect(0,0,drawCanvas.width,drawCanvas.height);
+dCtx.font='20px Nunito';dCtx.fillStyle='rgba(180,180,180,0.5)';dCtx.textAlign='center';dCtx.fillText('Pinta aquí para Yareli 🐾',drawCanvas.width/2,drawCanvas.height/2);
+function getPos(e,c){const r=c.getBoundingClientRect();const sx=c.width/r.width,sy=c.height/r.height;if(e.touches)return{x:(e.touches[0].clientX-r.left)*sx,y:(e.touches[0].clientY-r.top)*sy};return{x:(e.clientX-r.left)*sx,y:(e.clientY-r.top)*sy};}
+drawCanvas.addEventListener('mousedown',e=>{painting=true;dCtx.beginPath();const p=getPos(e,drawCanvas);dCtx.moveTo(p.x,p.y);});
+drawCanvas.addEventListener('mousemove',e=>{if(!painting)return;const p=getPos(e,drawCanvas);dCtx.lineWidth=brushSize;dCtx.lineCap='round';dCtx.lineJoin='round';dCtx.strokeStyle=currentColor;dCtx.lineTo(p.x,p.y);dCtx.stroke();dCtx.beginPath();dCtx.moveTo(p.x,p.y);});
+drawCanvas.addEventListener('mouseup',()=>{painting=false;});drawCanvas.addEventListener('mouseleave',()=>{painting=false;});
+drawCanvas.addEventListener('touchstart',e=>{e.preventDefault();painting=true;dCtx.beginPath();const p=getPos(e,drawCanvas);dCtx.moveTo(p.x,p.y);},{passive:false});
+drawCanvas.addEventListener('touchmove',e=>{e.preventDefault();if(!painting)return;const p=getPos(e,drawCanvas);dCtx.lineWidth=brushSize;dCtx.lineCap='round';dCtx.lineJoin='round';dCtx.strokeStyle=currentColor;dCtx.lineTo(p.x,p.y);dCtx.stroke();dCtx.beginPath();dCtx.moveTo(p.x,p.y);},{passive:false});
+drawCanvas.addEventListener('touchend',()=>{painting=false;});
+document.querySelectorAll('.color-dot').forEach(dot=>{dot.addEventListener('click',()=>{document.querySelectorAll('.color-dot').forEach(d=>d.classList.remove('active'));dot.classList.add('active');currentColor=dot.dataset.color;});});
+document.getElementById('brush-sm').addEventListener('click',()=>{brushSize=3;});
+document.getElementById('brush-md').addEventListener('click',()=>{brushSize=8;});
+document.getElementById('brush-lg').addEventListener('click',()=>{brushSize=18;});
+document.getElementById('clear-btn').addEventListener('click',()=>{dCtx.clearRect(0,0,drawCanvas.width,drawCanvas.height);dCtx.fillStyle='#fff9f0';dCtx.fillRect(0,0,drawCanvas.width,drawCanvas.height);});
+
+// VELITAS
+let candlesBlown=false;
+function blowCandles(){
+  if(candlesBlown)return;candlesBlown=true;
+  document.querySelectorAll('.flame').forEach(f=>{f.style.animation='none';f.style.opacity='0';f.style.transition='opacity 0.5s ease';});
+  document.getElementById('cakeMsg').textContent='¡Que todos tus sueños se cumplan, Yare! 🐾💕';
+  document.getElementById('blowBtn').textContent='¡Felicidades!';
+  document.getElementById('blowBtn').style.background='linear-gradient(135deg,#06d6a0,#457b9d)';
+  launchConfetti();
+}
+function launchConfetti(){
+  const colors=['#ff6eb4','#ffd166','#06d6a0','#e63946','#c77dff','#f4845f','#457b9d'];
+  const shapes=['🐹','⭐','🎀','✨','🌸','🐾','🐱'];
+  for(let i=0;i<120;i++){
+    setTimeout(()=>{
+      const el=document.createElement('div');el.className='confetti-piece';
+      if(Math.random()>0.4){el.textContent=shapes[Math.floor(Math.random()*shapes.length)];el.style.fontSize=(12+Math.random()*18)+'px';el.style.background='transparent';el.style.width='auto';el.style.height='auto';}
+      else{el.style.background=colors[Math.floor(Math.random()*colors.length)];el.style.borderRadius=Math.random()>0.5?'50%':'2px';el.style.width=(6+Math.random()*10)+'px';el.style.height=(6+Math.random()*10)+'px';}
+      el.style.left=(20+Math.random()*60)+'vw';el.style.top='50vh';document.body.appendChild(el);
+      const angle=(Math.random()*360)*Math.PI/180,velocity=150+Math.random()*300;
+      let x=parseFloat(el.style.left),y=window.innerHeight*0.5,op=1,rot=0,vx=Math.cos(angle)*velocity,vy=-Math.abs(Math.sin(angle)*velocity)-100;
+      function ap(){vy+=5;x+=vx*0.016;y+=vy*0.016;op-=0.012;rot+=vx*0.3;el.style.left=x+'vw';el.style.top=y+'px';el.style.opacity=op;el.style.transform=`rotate(${rot}deg)`;if(op>0&&y<window.innerHeight+50)requestAnimationFrame(ap);else el.remove();}
+      requestAnimationFrame(ap);
+    },i*25);
+  }
+}
+function resizeDrawCanvas(){const mw=Math.min(window.innerWidth-60,600);drawCanvas.style.width=mw+'px';drawCanvas.style.height=(mw*0.5)+'px';}
+resizeDrawCanvas();window.addEventListener('resize',resizeDrawCanvas);
+document.getElementById('hero').addEventListener('click',function(e){
+  const colors=['#ff6eb4','#ffd166','#06d6a0','#e63946','#c77dff'];
+  for(let i=0;i<12;i++){const el=document.createElement('div');el.className='confetti-piece';el.style.left=e.clientX+'px';el.style.top=e.clientY+'px';el.style.position='fixed';el.style.background=colors[Math.floor(Math.random()*colors.length)];el.style.borderRadius=Math.random()>0.5?'50%':'2px';el.style.width=(5+Math.random()*8)+'px';el.style.height=(5+Math.random()*8)+'px';document.body.appendChild(el);const angle=Math.random()*Math.PI*2,v=80+Math.random()*140;let x=e.clientX,y=e.clientY,vx=Math.cos(angle)*v,vy=Math.sin(angle)*v-60,op=1;function ap(){vy+=4;x+=vx*0.016;y+=vy*0.016;op-=0.025;el.style.left=x+'px';el.style.top=y+'px';el.style.opacity=op;if(op>0)requestAnimationFrame(ap);else el.remove();}requestAnimationFrame(ap);}
+});
+</script>
+</body>
+</html>
